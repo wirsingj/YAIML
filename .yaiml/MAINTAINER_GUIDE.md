@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.50.741e4ad5c7f6f656"
+yaiml-revision: "0.67.b223fa131d9369e8"
 yaiml: 0.2
 kind: maintainer
 title: YAIML Maintainer Guide
@@ -17,7 +17,7 @@ agent-guidance: Verify command claims when practical. Surface conflicts. Preserv
 
 Include any [pending corrections](changes.md).
 
-Documentation repository; no application build/test suite. Current [publication review](../docs/evaluation/COLD_START_REVIEW.md#052-publication-review) covers reference closure, both init forms/routes, live latest-tag execution and exact-source public retrieval; fresh-agent behavior remains unverified. Earlier [0.5.1 checks](../docs/evaluation/EVALUATION.md#post-review-cross-host-trial-gate-2026-10-24) retain their own scope. Host-delivered instructions/skill metadata and actual method reads do not validate every invocation or another host.
+Documentation repository; no application build/test suite. [Current do-it review](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) distinguishes observed same-chat invocation, failed/blocked isolated trials and unverified fresh-host behavior. The catalog has sixteen native routes. Loop has assisted same-session use; packaging execution remains unverified. Earlier [publication evidence](../docs/evaluation/COLD_START_REVIEW.md#revision-batch-audit) applies only to its recorded source, not later drafts.
 
 ## Review Procedure
 
@@ -26,14 +26,14 @@ Review substantial revisions:
 1. **Adopter experience:** start with init alone and no YAIML context; trace public source or labeled draft through bootstrap, local methods and fresh sessions. Check [lifecycle scenarios](../docs/evaluation/EVALUATION.md#one-prompt-skills-lifecycle). Record extra context, reminders and manual repairs as assistance.
 2. **Source project:** keep reusable material in `reference/`, explanation/evaluation/development documents in `docs/`, fictional projects in `examples/` and public direction in root `ROADMAP.md`. Reserve `.yaiml/` for our working context/audit/local methods; discovery may point out to project artifacts. Shared-method changes require adopter and self-use review. Check affected routes, Markdown links/anchors, plain-text paths, commands, reading hints and discovery maps after moves. Preserve historical record bytes and label old paths as history.
 3. **Evidence and retention:** distinguish source checks, internal dogfooding, isolated product trials and independent adoption. Apply [synthesis](../docs/PRUNING_AND_LIFECYCLE.md#sot-lifecycle); remove superseded history without disguising or relocating it.
-4. **Package and mechanical review:** check acquired-set links/anchors with source-only files absent, not just in the full checkout. Review document ownership as well as reachability/hashes; check the whole `reference/` tree without `.yaiml/` present, verify embedded revision placeholders, README prompt links and standalone/canonical init parity, and index relevant target docs. Check headers, fences, placeholders, whitespace and sensitive/location values.
+4. **Package and mechanical review:** check acquired-set links/anchors with source-only files absent, not just in the full checkout. Review document ownership as well as reachability/hashes; check the whole `reference/` tree without `.yaiml/` present, verify embedded revision placeholders, README prompt links and standalone/canonical init parity, and index relevant target docs. Check headers, fences, placeholders, whitespace and sensitive/location values. Parse saved YAML with duplicate-key rejection; verify required receipt fields and single host sections/stamps. Text-extracted links alone cannot validate discovery.
 5. **Final diff:** check scope, licensing and phase boundaries; commit/push when authorized. Report checks and limits.
 
-Review standalone init for small/mature projects, placement/relocation/collisions, missing access, routes, nested scope, repeat use, concurrency, unfamiliar discovery. Fresh-session checks omit YAIML reminders; distinguish configured instructions from observed reading/maintenance. Cover confirmed conversational decisions, tentative ideas, unchanged follow-ups, read-only tasks.
+Use the linked lifecycle scenarios for setup, repair, repeat use, path boundaries and concurrency. Fresh-session trials must disclose preloaded context: no chat history alone does not establish a clean reader. Distinguish configured routes, actual reads, invocation and fresh recall; preserve blocked/failed first outcomes after later fixes.
 
-Trace [YAIMLACP](../reference/YAIMLACP.md) through startup, confirmation/decline/no-answer, changed scope/cost, and missing-guide/host cases. Check context-only assessment, bounded handoffs, cancellation, and no infrastructure setup. Manual review establishes wording coverage; actual delegation and cost require a confirmed trial.
+For [YAIMLACP](../reference/YAIMLACP.md), check scoped approval, limits, cancellation and unavailable tools. Manual review proves wording coverage only; worker agreement is not independent verification. Reuse approval only within its disclosed scope.
 
-Check evidence guidance against shared-error agreement, irrelevant passing tests, missing baselines, authorized behavior changes, and unreproduced reports. Expected outcomes must not merely echo candidate output.
+Ground expected outcomes in independent requirements; unrelated passes and shared agent conclusions do not resolve regressions.
 
 Count affected whole-document whitespace-delimited words, including headers. Report growth reasons and overages outside memory. Preserve necessary knowledge and governed records; budgets never require padding or destructive pruning. Word counts do not prove token savings.
 

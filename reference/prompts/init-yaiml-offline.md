@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.56.7665a059b603a2d9 -->
+<!-- yaiml-revision: 0.67.b223fa131d9369e8 -->
 # Init YAIML Offline
 
 Paste this entire document into a project-aware agent to set up memory in local project files. All required guidance and the license are embedded below. "Offline" means no setup retrieval; it does not turn a hosted AI into a local model.
@@ -144,7 +144,7 @@ yaiml:
 
 ## Verify And Finish
 
-Check useful target-specific memory, four reachable roles, discovery/host routes, pending-record recall, revision/parent/path agreement, retained knowledge/notices and no unresolved placeholders. Confirm neither source-project artifacts nor source revision IDs were used as target facts/history. Check that actual setup decisions are recorded accurately; do not invent a project decision to demonstrate maintenance. Report actual checks separately from configured behavior, source identity, missing activation, word counts and budget overages. Leave fresh-session recall unverified unless a separately authorized trial actually ran; setup alone does not launch another agent.
+Validate saved discovery and record frontmatter as YAML, including duplicate-key rejection, with an available parser; report parsing unverified if none is available. Check a new receipt uses `incorporated-record-ids` and that host instructions/stamps were not duplicated. Resolving text-extracted paths alone is not discovery validation. Inspect actual files after partial writes before replaying edits. Check useful target-specific memory, four reachable roles, discovery/host routes, pending-record recall, revision/parent/path agreement, retained knowledge/notices and no unresolved placeholders. Confirm neither source-project artifacts nor source revision IDs were used as target facts/history. Check that actual setup decisions are recorded accurately; do not invent a project decision to demonstrate maintenance. Report actual checks separately from configured behavior, source identity, missing activation, word counts and budget overages. Leave fresh-session recall unverified unless a separately authorized trial actually ran; setup alone does not launch another agent.
 
 Full networked init adds the distributed methods and catalog, supported native routes, full revision/change-record/recovery references, optional coordination guidance and dormant core starters. This minimal version is a working memory/record workflow, without those optional methods. Upgrade only when separately requested; preserve this setup in place.
 
