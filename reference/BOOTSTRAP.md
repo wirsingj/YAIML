@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.56.7665a059b603a2d9"
+yaiml-revision: "0.67.b223fa131d9369e8"
 product-release: "0.6.0"
 release-status: experimental
 role: bootstrap-guide
@@ -108,4 +108,4 @@ For approved moves, reread concurrent changes, move only covered files without o
 
 ## Verify And Report
 
-Check all four core roles, revision/entry agreement and useful target-derived content, retained knowledge/authority, acquired bodies/notices, discovery of relevant existing project docs, catalog, all required skill references, native entry names/arguments and routes from root/subdirectories. Confirm source release plans, review evidence and source audit records are absent from the acquired set. Report usable/partial/blocked setup, applied source, connected/already-connected/incomplete routes, actual/unrun checks and affected word counts/budgets. Configuration is not observed behavior. Maintain material understanding and preserve uncommitted work. Leave reviewable changes; commit/push only when authorized.
+Validate the saved discovery and record frontmatter as YAML, including duplicate-key rejection, with an available parser; report parsing unverified if none is available. Check the receipt uses the required `incorporated-record-ids` field when newly created, and that host instructions/stamps were not duplicated. Resolving text-extracted paths alone is not discovery validation. After a partial write or failed command, inspect actual files before replaying edits. Check all four core roles, revision/entry agreement and useful target-derived content, retained knowledge/authority, acquired bodies/notices, discovery of relevant existing project docs, catalog, all required skill references, native entry names/arguments and routes from root/subdirectories. Confirm source release plans, review evidence and source audit records are absent from the acquired set. Report usable/partial/blocked setup, applied source, connected/already-connected/incomplete routes, actual/unrun checks and affected word counts/budgets. Configuration is not observed behavior. Maintain material understanding and preserve uncommitted work. Leave reviewable changes; commit/push only when authorized.

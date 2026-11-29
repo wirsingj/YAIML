@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.63.7ce032a3b160d120 -->
+<!-- yaiml-revision: 0.66.9113b0f3e1a8e6e4 -->
 # YAIML
 
 **Pick up the project. Skip the recap.**
@@ -43,7 +43,9 @@ Need setup without downloads? The **[offline prompt](reference/prompts/init-yaim
 
 ## Give The Work Some Structure
 
-Ask for what you need:
+Already have the idea and priorities in YAIML? Say "Just do it." [yaiml-do-it](reference/skills/yaiml-do-it/SKILL.md) picks up that direction, audits, implements, verifies and keeps memory current, continuing until useful authorized work is exhausted or it needs you. No workflow recipe or iteration count required.
+
+Or ask for a specific batch:
 
 > “Audit the project, complete the next five feasible priorities, then verify the results.”
 

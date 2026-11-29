@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.56.7665a059b603a2d9"
+yaiml-revision: "0.70.082a61041a664c50"
 role: release-identity
 title: YAIML Release
 purpose: Identify YAIML's product release and source-maintainer publication readiness.
@@ -13,7 +13,7 @@ This document belongs to the YAIML source project. Adopters record only applied 
 
 Product release: **0.6.0**. Status: **experimental**. Previous published guidance: **0.5.2**. Revision major: **0**. Discovery layout remains **0.2.0**.
 
-The 0.5.2 baseline separated reusable `reference/` material from this project's `.yaiml/` memory. Both init forms exclude completed source artifacts. The current package provides one retained-record workflow: consolidate during normal work with established sole ownership, defer during overlap, and prepare changes for review through the existing Git method. It supplies twelve methods plus one compatibility alias and the change-record guide. No adopter mode switch, hook or runtime is introduced. Default acquisition targets `refs/tags/latest`; local review preparation does not establish publication. A version label alone proves no reliability.
+The 0.5.2 baseline separated reusable `reference/` material from this project's `.yaiml/` memory. Both init forms exclude completed source artifacts. The current package provides one retained-record workflow: consolidate during normal work with established sole ownership, defer during overlap, and prepare changes for review through the existing Git method. The current catalog supplies fifteen methods plus one compatibility alias, including packaging, counted loops and outcome-driven do-it, alongside the change-record guide. No adopter mode switch, hook or runtime is introduced. Default acquisition targets `refs/tags/latest`; local review preparation does not establish publication. A version label alone proves no reliability.
 
 Networked acquisition requires exact tag `refs/tags/latest`, peeled once to a commit for all `reference/` resources. The tag is a moving public-ready pointer, not an immutable content identity. A same-named branch is never a substitute. Consumer product identity lives in `reference/BOOTSTRAP.md`; this planning document is not retrieved. Existing layouts, local adaptations, retained records and earlier grants survive upgrade. Prior trials remain attributed to their tested revisions; the new layout requires fresh acceptance.
 

@@ -1,11 +1,11 @@
-<!-- yaiml-revision: 0.62.ea5e56759cd3932d -->
+<!-- yaiml-revision: 0.67.b223fa131d9369e8 -->
 # YAIML Examples
 
 These fictional projects show how project-specific memory differs from reusable YAIML guidance. They are examples to read, not files to copy into an unrelated project.
 
 | Example | What to explore |
 | --- | --- |
-| [Current memory](current-memory/README.md) | Annotated excerpts of all four current roles, pending corrections and evidence boundaries; not a complete init output. |
+| [Current memory](current-memory/README.md) | Four current roles, pending corrections and a complete authored offline layout; explicitly not an executed init result. |
 | [Minimal Notes](minimal-notes/README.md) | A small memory family, agent instructions and a paste-and-go demonstration. |
 | [Canopy Dispatch](canopy-dispatch/docs/SoTD.md) | A larger project's current state, architecture, maintainer procedures and release/trust concerns. Its [discovery map](canopy-dispatch/yaiml.yml) locates the family. |
 

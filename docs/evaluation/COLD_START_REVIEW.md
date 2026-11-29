@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.56.7665a059b603a2d9"
+yaiml-revision: "0.67.b223fa131d9369e8"
 yaiml: 0.2
 role: review
 title: Cold Start Review
@@ -13,6 +13,19 @@ agent-guidance: Treat this as review evidence, not a normative source. Verify cu
 ---
 
 # Cold Start Review
+
+## Do-It First Execution
+
+On 2026-11-29, the maintainer invoked `yaiml-do-it` after authoring it. The host delivered its new metadata in the same chat; the lead read its native/canonical route and executed audit, implementation, verification and maintenance. This establishes same-chat use, not fresh-session discovery or slash-menu activation.
+
+The maintainer approved two isolated, no-network workers with one attempt each and no descendants: offline initialization and adapted-copy repair. Their source snapshot contained only reference resources and the license, including unpublished do-it changes. Snapshot manifest SHA-256: `755c28d6f10fda0ecf4daac68b7cd1943ebff54cadcc71c6c579878150a1c540`; bootstrap was `0.56.7665a059b603a2d9`, do-it `0.66.9113b0f3e1a8e6e4`. Raw fixtures stay outside tracked content. Neither worker had parent chat history, but both reported preloaded source instructions/skill metadata. Exclude both from uncontaminated fresh-session evidence.
+
+- **Offline:** automatic approval review blocked the local generation/validation command with “blocked by policy,” without a specific explanation. Final inventory and lead comparison confirm only the unchanged brief remains. Initialization, recall and idempotence were not exercised.
+- **Repair:** the worker preserved the brief, original core bodies, fifteen-minute break, legacy layout and local skill, and reported passing checks. Independent inspection rejected acceptance: discovery YAML raises a parser error at line 25, host instructions and stamp appear twice, and the new receipt uses `incorporated-records` instead of required `incorporated-record-ids`. Useful artifact preservation is not successful repair. The failed artifacts and original report/record remain unchanged; no second worker attempt or lead repair was claimed.
+
+Both init forms now require validating saved YAML with duplicate-key rejection, checking the exact new receipt field and duplicate routes/stamps, and inspecting partial writes before replay. Those instruction changes have not received a behavioral rerun. Available-parser absence must be reported as unverified, not passed. Existing requirements already prohibited duplicate routes; the failure demonstrates a verification gap, not permission to duplicate them.
+
+Lead checks passed for 80 prose links within the isolated reference snapshot and sixteen matching catalog/native method routes. The new [workshop layout](../../examples/current-memory/README.md) is authored teaching material with independently checked discovery, receipt, links and complete notice, not output from either worker. Current source-memory synthesis incorporates pending corrections without altering retained record bytes. Neither these checks nor the two trials establishes independent adoption, comparative effectiveness, publication or additional-host reliability.
 
 ## Revision Batch Audit
 

@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.62.ea5e56759cd3932d"
+yaiml-revision: "0.67.b223fa131d9369e8"
 yaiml: 0.2
 kind: evaluation-guide
 title: Evaluation And Case Studies
@@ -17,6 +17,8 @@ agent-guidance: Record limitations honestly. Do not turn one small test into uni
 ## Post-Review Cross-Host Trial Gate (2026-10-24)
 
 The 0.5.1 hardening session ran in Codex desktop on Windows with source-project context already supplied. Local command discovery found neither `claude` nor `copilot` on PATH. No additional host was available through the task's tools, and no fresh-session trial was launched. Later StateMesh setup found Codex CLI on PATH; its availability is not execution or additional-host evidence. No host was installed and no private host logs were inspected. This is an environment blocker, not evidence of failure by either product. Availability of another executable outside PATH was not investigated.
+
+On 2026-11-29, local command discovery found a Copilot executable on PATH; Claude remained undiscovered there. No Copilot session, authentication or model access was exercised. This narrows the earlier environment blocker without establishing another-host reliability. The [do-it trials](COLD_START_REVIEW.md#do-it-first-execution) used the existing host and inherited source context, so they do not satisfy this gate.
 
 | Requested observation | Result in this session |
 | --- | --- |

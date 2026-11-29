@@ -1,7 +1,7 @@
-<!-- yaiml-revision: 0.62.ea5e56759cd3932d -->
+<!-- yaiml-revision: 0.67.b223fa131d9369e8 -->
 # A Current Memory Example
 
-This fictional workshop shows how the four current memory roles fit together. These are annotated excerpts, not a complete installation, an executed init result or evidence that an agent remembered anything. Use [full init](../../reference/prompts/init-yaiml.md) or [offline init](../../reference/prompts/init-yaiml-offline.md) to establish actual project files; do not copy these fictional facts into a real project.
+This fictional workshop shows how the four current memory roles fit together. Read the annotated excerpts below, or inspect the [complete authored offline layout](workshop/BRIEF.md): [discovery](workshop/.yaiml/yaiml.yml), [state](workshop/.yaiml/SOT.md), [architecture](workshop/.yaiml/ARCHITECTURE.md), [working procedures](workshop/.yaiml/MAINTAINER_GUIDE.md), [audit receipt](workshop/.yaiml/changes.md), [operating rules](workshop/.yaiml/YAIML_GUIDE.md), [notice](workshop/.yaiml/YAIML_NOTICE.md) and [host instructions](workshop/AGENTS.md). The layout is an authored teaching artifact, not executed init output or evidence that an agent remembered anything. Use [full init](../../reference/prompts/init-yaiml.md) or [offline init](../../reference/prompts/init-yaiml-offline.md) to establish actual project files; do not copy these fictional facts into a real project.
 
 ## The Human Brief
 
@@ -73,9 +73,9 @@ Suppose a later human decision changes the venue to Hall C. With sole ownership,
 
 The older record remains retained. A new decision does not turn yesterday's accurately recorded decision into an error to erase.
 
-## What A Complete Setup Adds
+## From Excerpts To Files
 
-Actual files have populated role headers and revision stamps. A discovery map locates all four owners; supported host instructions point sessions to the operating guide. Full setup also installs local methods, their required resources and notice. The offline prompt supplies its embedded guidance and notice without acquiring skills. This page intentionally omits that setup machinery rather than pretending the excerpts are ready to install.
+Actual files have populated role headers and revision stamps. A discovery map locates all four owners; supported host instructions point sessions to the operating guide. Full setup also installs local methods, their required resources and notice. The offline prompt supplies its embedded guidance and notice without acquiring skills. The linked workshop contains those minimal offline files and a self-contained illustrative baseline record. Its local revision is independent of this source repository. No skills are installed in that offline example. Do not copy its fictional facts or receipt into a real project.
 
 ## Check Understanding
 
