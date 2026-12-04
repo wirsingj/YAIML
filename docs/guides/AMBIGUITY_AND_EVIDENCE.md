@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: ambiguity-guide
 title: Ambiguity And Evidence
@@ -7,7 +7,7 @@ purpose: Preserve YAIML's truth-source model and uncertainty vocabulary.
 belongs-here: authority rules, evidence labels, divergence handling, common separations, evidence-note guidance.
 not-here: project-specific facts, command reference, complete audit history.
 durability: durable; update when evidence vocabulary or authority rules change.
-read-with: Concepts; Core Document Family; Stable Headers.
+read-with: Concepts; Core Document Family.
 update-when: truth-source distinctions, labels, or divergence-handling guidance change.
 agent-guidance: Resist false certainty. Preserve conflicts. Do not collapse intent, inference, and implementation reality.
 ---

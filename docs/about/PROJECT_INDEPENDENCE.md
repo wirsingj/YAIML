@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: project-independence
 title: Project Independence
@@ -16,7 +16,7 @@ agent-guidance: Preserve the maintainer declaration. Do not infer legal conclusi
 
 YAIML is intended to be a public, personally maintained project.
 
-The repository is shared so people can read it, try it, adapt it, and give feedback. Published YAIML uses the [YAIML Attribution and No-Resale License](../LICENSE.md), with Jeff Wirsing credited for the original work. The maintainer permits use in commercial products and client work, including supporting integration, but prohibits selling YAIML itself or charging for access to a modified or rebranded fork without separate permission. Free sharing/forks retain attribution and the license; adopting projects keep their own ownership and licensing.
+The repository is shared so people can read it, try it, adapt it, and give feedback. Published YAIML uses the [YAIML Attribution and No-Resale License](../../LICENSE.md), with Jeff Wirsing credited for the original work. The maintainer permits use in commercial products and client work, including supporting integration, but prohibits selling YAIML itself or charging for access to a modified or rebranded fork without separate permission. Free sharing/forks retain attribution and the license; adopting projects keep their own ownership and licensing.
 
 These custom source-available terms are not OSI-approved open source; professional legal review remains outstanding despite publication. They do not revoke earlier MIT grants. The restriction covers licensed material and adaptations, not ownership of ideas, methods or independent work; [copyright distinguishes expression from ideas](https://www.copyright.gov/what-is-copyright/). No known outside adoption has been reported by the maintainer; that does not establish that no earlier copies exist.
 

@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: case-study
 title: YTMMOCC Case Study
@@ -53,7 +53,7 @@ documents:
 
 The map points to the three core documents and `.yaiml/YAIML.md`. Its paths are inspectable; successful discovery by other consumers has not been tested here.
 
-Lesson for YAIML: apply the [discovery migration policy](../../ADOPTION_AND_UPGRADES.md#discovery-layout-compatibility), preserving this map during routine refreshes.
+Lesson for YAIML: apply the [discovery migration policy](../../guides/ADOPTION_AND_UPGRADES.md#discovery-layout-compatibility), preserving this map during routine refreshes.
 
 ## Preserved Knowledge Traced To Evidence
 

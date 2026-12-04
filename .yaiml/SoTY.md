@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.69.2e4f6fc0487eb8b9"
+yaiml-revision: "0.74.4ba9013cf155560c"
 yaiml: 0.2
 kind: sot
 title: SoTY
@@ -19,7 +19,7 @@ Include any [pending corrections](changes.md).
 
 ## North Star And Human Direction
 
-YAIML means Yet Another AI Markup Language: project-owned understanding in ordinary Markdown, shared by humans and agents across chats/models. Lead with file-based memory, explain missing concepts and remove redundancy. “Softerware” means agents read, act, check and maintain understanding. Memory, skills, records and init serve that purpose; broader-domain usefulness remains unverified.
+YAIML means Yet Another AI Markup Language: project-owned understanding in ordinary Markdown, shared by humans and agents across chats/models. Lead with file-based memory, explain missing concepts and remove redundancy. The README must stand alone for anyone arriving with the repository link: explain intentions, core files, everyday use, setup and boundaries. Preserve that foundation across chat topics; links supply depth. “Softerware” means agents read, act, check and maintain understanding; broader-domain usefulness remains unverified.
 
 Maintainer direction: one prompt establishes useful context and discoverable methods without prior YAIML knowledge. Ordinary conversation maintains memory without reminders; commands are optional. The approved [yaiml-do-it](../reference/skills/yaiml-do-it/SKILL.md) advances direction already recorded, auditing, implementing, verifying and maintaining until useful authorized work is exhausted or needs the user. It requires neither a new brief nor iteration counts.
 
@@ -27,13 +27,13 @@ Stabilize as an early public experiment, not a runtime or formal specification. 
 
 Product-first navigation: reusable resources in `reference/`, explanations/evaluation in `docs/`, teaching in `examples/`, public direction in `ROADMAP.md`; `.yaiml/` holds only our memory, audit and local methods. Init distributes agnostic resources and notices, never our populated context. Preserve mature adopter layouts, local knowledge and offline/networked entry points. Full acquisition defaults to exact `refs/tags/latest` resolved once; alternatives need explicit requests.
 
-Preserve [independence](../docs/PROJECT_INDEPENDENCE.md), confidentiality, attribution and [custom licensing](../LICENSE.md): commercial/client use is permitted; selling YAIML or charging for forks is restricted. Earlier grants remain intact. No unsupported professional conclusions. [YAIMLACP](../reference/YAIMLACP.md) requires scoped affirmative confirmation before coordination. [Versioning](../reference/VERSIONING.md) preserves changed-path records and lineage; unchanged/read-only work creates none. Work uses revision-cycle branches; product-version decisions are separate. Approved stable-main publication advances public-ready `latest` without a GitHub Release; numbered tags stay fixed.
+Preserve [independence](../docs/about/PROJECT_INDEPENDENCE.md), confidentiality, attribution and [custom licensing](../LICENSE.md): commercial/client use is permitted; selling YAIML or charging for forks is restricted. Earlier grants remain intact. No unsupported professional conclusions. [YAIMLACP](../reference/YAIMLACP.md) requires scoped affirmative confirmation before coordination. [Versioning](../reference/VERSIONING.md) preserves changed-path records and lineage; unchanged/read-only work creates none. Work uses revision-cycle branches; product-version decisions are separate. Approved stable-main publication advances public-ready `latest` without a GitHub Release; numbered tags stay fixed.
 
 ## Current State And Evidence
 
-Experimental [0.6.0](../docs/development/RELEASE.md) labels the local guidance. [Publication evidence](../docs/evaluation/COLD_START_REVIEW.md#revision-batch-audit) applies to the pre-label merge at `0273501`; it does not validate later draft methods or behavioral changes. Do-it and this iteration await integration/publication.
+Experimental [0.6.0](../docs/development/RELEASE.md) guidance, including do-it, loop and packaging, is published through [PR #7](https://github.com/wirsingj/YAIML/pull/7) at `d71ad549d08186e5bd6604bfb527f74a06bb0620`; live main/latest matched. The [portfolio refresh](../docs/evaluation/COLD_START_REVIEW.md#publication-and-portfolio-refresh) applied that pin to 25 adopter folders, preserving local methods and current project snapshots. Source provenance is pending owning-project consolidation; publication and artifact checks do not establish fresh-session reliability.
 
-[Current run](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) observed same-chat host metadata discovery and actual do-it invocation, not fresh-session activation. One authorized repair worker preserved original facts and acquired methods, but failed acceptance: invalid discovery YAML, a wrong receipt field and duplicate host instructions. The offline worker was blocked before writes. Both inherited source context; neither is clean fresh-session evidence. Init verification now explicitly addresses those failures; behavioral revalidation remains open. The [workshop](../examples/current-memory/README.md) supplies a complete authored offline layout, not executed init output.
+[Source navigation review](../docs/evaluation/COLD_START_REVIEW.md#repository-navigation-review) observed fresh-chat delivery of instructions/native metadata and actual orientation use, not fresh execution of every skill. The [do-it run](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) established same-chat invocation. Its repair worker preserved facts/methods but failed acceptance: invalid YAML, a wrong receipt field and duplicate host instructions. The offline worker was blocked before writes. Both inherited source context; neither is clean fresh-session evidence. Setup corrections still need behavioral replay. The [workshop](../examples/current-memory/README.md) is authored teaching material, not executed init output.
 
 [Diagram checks](../docs/evaluation/COLD_START_REVIEW.md#diagram-skill-review) cover package closure, rendering and a controlled update. Loop has assisted same-session use; packaging execution is unverified. [StateMesh's input repair](../docs/evaluation/EVALUATION.md#statemesh-input-repair-2026-11-07) extracted actual branch context; autonomous candidate acceptance/merging remains unverified. One earlier comparison found no advantage. Simulated readers and source artifact checks do not establish human usability, effectiveness or token savings.
 
@@ -47,7 +47,7 @@ Experimental [0.6.0](../docs/development/RELEASE.md) labels the local guidance. 
 
 ## Immediate Priorities
 
-1. Revalidate both init forms and adapted-copy repair in uncontaminated fresh sessions, using exact sources and independent artifact checks. Current draft changes need behavioral replay; native menus and fresh recall remain separate.
+1. Revalidate both init forms and adapted-copy repair in uncontaminated fresh sessions, using exact sources and independent artifact checks. Published setup corrections need behavioral replay; native menus and fresh recall remain separate.
 2. Establish actual additional-host access and run the [cross-host trial](../docs/evaluation/EVALUATION.md#post-review-cross-host-trial-gate-2026-10-24); retain source-selection, interruption/revert and longer-sequence gaps.
 3. Track separately authorized consumer repairs and the historical-disclosure decision before broader portfolio rollout. External work is not a prerequisite for independent YAIML use.
 4. Repeat the [comparison](../docs/evaluation/EVALUATION.md#ready-to-run-comparison) against equally informative ordinary docs, including setup cost; obtain independent owner/new-reader feedback.

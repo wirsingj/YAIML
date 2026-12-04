@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.67.b223fa131d9369e8"
+yaiml-revision: "0.74.4ba9013cf155560c"
 yaiml: 0.2
 role: review
 title: Cold Start Review
@@ -13,6 +13,24 @@ agent-guidance: Treat this as review evidence, not a normative source. Verify cu
 ---
 
 # Cold Start Review
+
+## Repository Navigation Review
+
+On 2026-12-04, the maintainer requested a clearer repository and a durable introduction that works for anyone arriving with only its link. Documentation groups six reader guides, background, evaluation and development; three smaller guides were merged into their owners, six prompt wrappers became one reference, and older teaching families moved under `examples/legacy/`. The README explains intentions, core files, everyday use and setup before specialized workflows, then covers tool/team/data/license boundaries and the repository map. Contributor guidance preserves those fundamentals across later changes.
+
+The layout revision checked four discovery maps with duplicate-key rejection, sixteen native routes and the 28-resource acquisition set in default/custom homes without source-only dependencies. It preserved merged guide bodies and legacy example facts. The README revision checked 360 active Markdown links/anchors, including 37 in the README, and parsed table/fence structure. Commit preparation rechecked 363 links after memory reconciliation, both init forms' parity/placeholders/notices, package closure, recorded iteration boundaries and retained-record integrity. Canonical methods, templates, setup prompts and legal notices remain unchanged. Historical diagram paths retain their original Git snapshot attribution.
+
+This chat received project instructions and native YAIML skill metadata; orientation was actually read and used. That establishes host delivery here, not execution of every skill, native-menu behavior or independent adopter reliability. The review is editorial/source verification with structural Markdown rendering, not a human reader trial, GitHub visual inspection, organizational approval or publication. Authorized commit preparation reconciles the completed source records into current memory and its receipt; earlier records preserve the authoring-time deferral. Local configuration remains outside the batch.
+
+## Publication And Portfolio Refresh
+
+On 2026-11-29, the maintainer requested publication and a portfolio-wide refresh, with ShepAIrd assistance. [PR #7](https://github.com/wirsingj/YAIML/pull/7) merged the reviewed revision-cycle branch at `d71ad549d08186e5bd6604bfb527f74a06bb0620`. Live `refs/tags/latest` resolved to that commit. Public do-it content matched the pinned Git source after CRLF/LF normalization. Experimental product identity remains 0.6.0; the commit pins this update. Earlier failed/blocked behavioral trials below remain unresolved.
+
+ShepAIrd registry/discovery plus the active project inventory identified 25 adopter folders, excluding the source project and disposable trials. Each received all sixteen distributed methods and native routes, including do-it. Historical resource comparisons identified fifteen adapted files; the update preserved stricter source selection, custom placement/notices and Glyph-owned methods. Current project snapshots and existing receipts/records were preserved; 25 refresh records hold pending provenance corrections. Nine older installations received explicitly unconsolidated prospective receipts and discovery routes; their older core labels await owned reconciliation. No downstream application backlog, deployment or Git publication was performed.
+
+Checks passed: 1,552 package links, canonical/native routing, saved YAML and exact update-path coverage; 350 protected core/receipt/record/custom-skill hashes remained unchanged. New source/acquisition files contain no machine-local location patterns. These are deterministic artifact checks, not independent fresh-agent upgrade trials or native-menu acceptance.
+
+ShepAIrd initially rejected the valid null consolidated-revision state in nine new receipts. A focused local reader fix now accepts literal null only with an empty exact incorporated set, exposing all retained records as pending; malformed/quoted-null forms stay rejected. The new regression failed before correction, all 67 tests pass afterward, and its read-only reader sees every portfolio refresh record without issues. That repair and downstream updates remain local, with retained project-specific change records. Local counts and backups remain outside shared guidance.
 
 ## Do-It First Execution
 

@@ -1,9 +1,9 @@
-<!-- yaiml-revision: 0.54.58ecbd56ad7274ae -->
+<!-- yaiml-revision: 0.72.fcf5c6fc92523af2 -->
 # YAIML Roadmap
 
 YAIML's goal is useful, project-owned memory across agents and teams. Industry-standard adoption is the long-term ambition; maturity claims should follow outside use and evidence.
 
-One [init prompt](reference/prompts/init-yaiml.md) asks the agent to establish memory and guidance files in the target project. Evaluate the full [skills lifecycle](docs/SKILLS_AND_LIFECYCLE.md) from a new user's perspective, with no prior YAIML knowledge or maintainer-local paths.
+One [init prompt](reference/prompts/init-yaiml.md) asks the agent to establish memory and guidance files in the target project. Evaluate the full [skills lifecycle](docs/guides/SKILLS_AND_LIFECYCLE.md) from a new user's perspective, with no prior YAIML knowledge or maintainer-local paths.
 
 ## Now
 
@@ -14,7 +14,7 @@ One [init prompt](reference/prompts/init-yaiml.md) asks the agent to establish m
 - Gather three kinds of case evidence: a maintainer-owned project, an unfamiliar public repository, and a project owned by someone else. [YTMMOCC](docs/evaluation/case-studies/YTMMOCC.md) supplies maintainer-owned inspection evidence only.
 - Run comparable fresh-session tasks and retain failures and neutral results. Measure context cost as well as useful work.
 - Refine headers, prompt length, and supporting-document split decisions from those trials.
-- Run the [prepared sanitized demo](examples/minimal-notes/README.md#short-paste-and-go-demo) with new readers and check what a fresh session recovers.
+- Run the [prepared sanitized demo](examples/legacy/minimal-notes/README.md#short-paste-and-go-demo) with new readers and check what a fresh session recovers.
 - Keep the [private sensitive-reporting route](SECURITY.md) available; GitHub's read-only API confirmed it enabled on 2026-10-18. Delivery remains untested.
 
 ## Public Pilot
