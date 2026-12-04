@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.74.4ba9013cf155560c"
+yaiml-revision: "0.77.275456c83dc849cc"
 yaiml: 0.2
 kind: maintainer
 title: YAIML Maintainer Guide
@@ -17,7 +17,7 @@ agent-guidance: Verify command claims when practical. Surface conflicts. Preserv
 
 Include any [pending corrections](changes.md).
 
-Documentation repository; no application build/test suite. [Navigation review](../docs/evaluation/COLD_START_REVIEW.md#repository-navigation-review) records source checks and fresh-chat instruction/metadata delivery with orientation use. The [do-it review](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) retains same-chat invocation and failed/blocked trials. The catalog has sixteen native routes; loop has assisted use, packaging execution remains unverified. [Publication evidence](../docs/evaluation/COLD_START_REVIEW.md#publication-and-portfolio-refresh) identifies the published pin; local source checks do not establish fresh-adopter reliability.
+Documentation repository; no application build/test suite. [Navigation review](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#repository-navigation-review) records source checks and fresh-chat instruction/metadata delivery with orientation use. The [do-it review](../docs/evaluation/reports/ADOPTION_AND_MAINTENANCE.md#do-it-first-execution) retains same-chat invocation and failed/blocked trials. The catalog has sixteen native routes; loop has assisted use, packaging execution remains unverified. [Publication evidence](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#publication-and-portfolio-refresh) identifies the November portfolio pin; local source checks do not establish fresh-adopter reliability.
 
 ## Review Procedure
 
@@ -60,11 +60,11 @@ rg -n 'documents:|discovery|version' .yaiml/yaiml.yml reference docs examples
 
 Commands are procedures, not passes. Record executed checks and scope in the review note. Use `git diff --cached --check` for staged changes; inspect the commit range after committing.
 
-For diagram-method changes, check isolated format-note acquisition, XML/reference integrity, evidence labels and preservation of human edits. Render with existing local tools when available; distinguish structural checks from visual acceptance. [Diagram review](../docs/evaluation/COLD_START_REVIEW.md#diagram-skill-review) records the tested scope.
+For diagram-method changes, check isolated format-note acquisition, XML/reference integrity, evidence labels and preservation of human edits. Render with existing local tools when available; distinguish structural checks from visual acceptance. [Diagram review](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#diagram-skill-review) records the tested scope.
 
 ## Propagating Revisions
 
-The shared guide owns ordinary work; skills add specialized methods; prompts/host entries route to their owners. Update owners and callers together. Check seed parity, isolated package closure, skill metadata/arguments, links/anchors, eleven starters, notice and [coverage](../docs/evaluation/COLD_START_REVIEW.md#maintenance-prompt-coverage). Keep:
+The shared guide owns ordinary work; skills add specialized methods; prompts/host entries route to their owners. Update owners and callers together. Check seed parity, isolated package closure, skill metadata/arguments, links/anchors, eleven starters, notice and [coverage](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#maintenance-prompt-coverage). Keep:
 
 - SoTY current when meaning, risks, priorities, or evidence changes;
 - Architecture current when roles or artifact boundaries change;
@@ -104,4 +104,4 @@ Review the worktree before staging; preserve unrelated work and shared history. 
 
 Collect work on revision-cycle branches; test/review the batch before merging. Choose any product-version bump separately under [release guidance](../docs/development/RELEASE.md). `main` is stable development; merging there is the maintainer's public-ready decision. The source-only [latest workflow](../.github/workflows/latest.yml) advances only `refs/tags/latest` after main updates, without creating a GitHub Release. Numbered tags, if used, stay immutable. Publish resources with the seed, then verify the workflow and public retrieval at the resolved commit. If tag rules or token permissions block advancement, report the failure; do not bypass protections. A manual workflow rerun on main can retry after the maintainer resolves the cause.
 
-`reference/BOOTSTRAP.md` owns consumer product identity; [RELEASE.md](../docs/development/RELEASE.md) owns source readiness. Project-memory-only changes need no product-version bump. Current evidence belongs in [Cold Start Review](../docs/evaluation/COLD_START_REVIEW.md); local checks cannot prove publication.
+`reference/BOOTSTRAP.md` owns consumer product identity; [RELEASE.md](../docs/development/RELEASE.md) owns source readiness. Project-memory-only changes need no product-version bump. Current synthesis and links to retained topic reports belong in [Cold Start Review](../docs/evaluation/COLD_START_REVIEW.md); local checks cannot prove publication.

@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.74.4ba9013cf155560c"
+yaiml-revision: "0.77.275456c83dc849cc"
 yaiml: 0.2
 kind: sot
 title: SoTY
@@ -19,7 +19,7 @@ Include any [pending corrections](changes.md).
 
 ## North Star And Human Direction
 
-YAIML means Yet Another AI Markup Language: project-owned understanding in ordinary Markdown, shared by humans and agents across chats/models. Lead with file-based memory, explain missing concepts and remove redundancy. The README must stand alone for anyone arriving with the repository link: explain intentions, core files, everyday use, setup and boundaries. Preserve that foundation across chat topics; links supply depth. “Softerware” means agents read, act, check and maintain understanding; broader-domain usefulness remains unverified.
+YAIML means Yet Another AI Markup Language: project-owned understanding in ordinary Markdown, shared by humans and agents across chats/models. Lead with file-based memory and explain missing concepts. Cleanup preserves unique useful facts, rationale, evidence and constraints; age, length and file count alone never justify removal. The README must stand alone for anyone arriving with the repository link: explain intentions, core files, everyday use, setup and boundaries. Preserve that foundation across chat topics; links supply depth. “Softerware” means agents read, act, check and maintain understanding; broader-domain usefulness remains unverified.
 
 Maintainer direction: one prompt establishes useful context and discoverable methods without prior YAIML knowledge. Ordinary conversation maintains memory without reminders; commands are optional. The approved [yaiml-do-it](../reference/skills/yaiml-do-it/SKILL.md) advances direction already recorded, auditing, implementing, verifying and maintaining until useful authorized work is exhausted or needs the user. It requires neither a new brief nor iteration counts.
 
@@ -31,11 +31,11 @@ Preserve [independence](../docs/about/PROJECT_INDEPENDENCE.md), confidentiality,
 
 ## Current State And Evidence
 
-Experimental [0.6.0](../docs/development/RELEASE.md) guidance, including do-it, loop and packaging, is published through [PR #7](https://github.com/wirsingj/YAIML/pull/7) at `d71ad549d08186e5bd6604bfb527f74a06bb0620`; live main/latest matched. The [portfolio refresh](../docs/evaluation/COLD_START_REVIEW.md#publication-and-portfolio-refresh) applied that pin to 25 adopter folders, preserving local methods and current project snapshots. Source provenance is pending owning-project consolidation; publication and artifact checks do not establish fresh-session reliability.
+Experimental [0.6.0](../docs/development/RELEASE.md) guidance, including do-it, loop and packaging, is published through [PR #7](https://github.com/wirsingj/YAIML/pull/7) at `d71ad549d08186e5bd6604bfb527f74a06bb0620`; main/latest matched at that review. The later [README/navigation PR #8](https://github.com/wirsingj/YAIML/pull/8) merged at `025622bdbbbce20ab512c02f4d24f946553e08e4`; current `latest` was not rechecked. The [portfolio refresh](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#publication-and-portfolio-refresh) applied the PR #7 pin to 25 adopter folders, preserving local methods and current project snapshots. Source provenance is pending owning-project consolidation; publication and artifact checks do not establish fresh-session reliability.
 
-[Source navigation review](../docs/evaluation/COLD_START_REVIEW.md#repository-navigation-review) observed fresh-chat delivery of instructions/native metadata and actual orientation use, not fresh execution of every skill. The [do-it run](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) established same-chat invocation. Its repair worker preserved facts/methods but failed acceptance: invalid YAML, a wrong receipt field and duplicate host instructions. The offline worker was blocked before writes. Both inherited source context; neither is clean fresh-session evidence. Setup corrections still need behavioral replay. The [workshop](../examples/current-memory/README.md) is authored teaching material, not executed init output.
+[Source navigation review](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#repository-navigation-review) observed fresh-chat delivery of instructions/native metadata and actual orientation use, not fresh execution of every skill. The [do-it run](../docs/evaluation/reports/ADOPTION_AND_MAINTENANCE.md#do-it-first-execution) established same-chat invocation. Its repair worker preserved facts/methods but failed acceptance: invalid YAML, a wrong receipt field and duplicate host instructions. The offline worker was blocked before writes. Both inherited source context; neither is clean fresh-session evidence. Setup corrections still need behavioral replay. The [workshop](../examples/current-memory/README.md) is authored teaching material, not executed init output.
 
-[Diagram checks](../docs/evaluation/COLD_START_REVIEW.md#diagram-skill-review) cover package closure, rendering and a controlled update. Loop has assisted same-session use; packaging execution is unverified. [StateMesh's input repair](../docs/evaluation/EVALUATION.md#statemesh-input-repair-2026-11-07) extracted actual branch context; autonomous candidate acceptance/merging remains unverified. One earlier comparison found no advantage. Simulated readers and source artifact checks do not establish human usability, effectiveness or token savings.
+[Diagram checks](../docs/evaluation/reports/SOURCE_AND_PUBLICATION.md#diagram-skill-review) cover package closure, rendering and a controlled update. Loop has assisted same-session use; packaging execution is unverified. [StateMesh's input repair](../docs/evaluation/case-studies/STATEMESH.md#statemesh-input-repair-2026-11-07) extracted actual branch context; autonomous candidate acceptance/merging remains unverified. One earlier comparison found no advantage. Simulated readers and source artifact checks do not establish human usability, effectiveness or token savings.
 
 ## Active Risks And Gaps
 

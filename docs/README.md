@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.73.34335371b90148b2 -->
+<!-- yaiml-revision: 0.77.275456c83dc849cc -->
 # YAIML Documentation
 
 Start with [setup](../reference/prompts/init-yaiml.md) or the [current example](../examples/current-memory/README.md). The pages here explain the convention and its evidence; they are optional reading alongside the reusable methods.
@@ -18,9 +18,9 @@ The agent instructions live in [reference/](../reference/README.md): the shared 
 
 ## Evidence And Development
 
-- [Review evidence and limits](evaluation/COLD_START_REVIEW.md), [evaluation method](evaluation/EVALUATION.md) and [case studies](evaluation/case-studies/).
+- [Current evidence and open gaps](evaluation/COLD_START_REVIEW.md): a summary with complete reports grouped by adoption, concurrency, and source/publication checks.
+- [Evaluation methods](evaluation/EVALUATION.md): trial designs, acceptance criteria and reporting guidance; [case studies](evaluation/case-studies/) retain project-specific evidence.
 - [Roadmap](../ROADMAP.md), [contributing](../CONTRIBUTING.md) and [publication procedure](development/RELEASE.md).
-- [Historical intent-record prototype](development/INTENT_LOG_PROTOTYPE.md), retained as design/evaluation history.
 
 ## Background
 

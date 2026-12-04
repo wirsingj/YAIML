@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.73.34335371b90148b2 -->
+<!-- yaiml-revision: 0.75.2fcc32afcb43c398 -->
 # YAIML
 
 **Pick up the project. Skip the recap.**
@@ -121,8 +121,8 @@ This repository develops YAIML **and uses YAIML to manage its own development**.
 | [reference/](reference/README.md) | Reusable setup prompts, canonical skills, shared guides, and templates—the material used for adoption. |
 | [docs/](docs/README.md) | Explanations, background, evaluation evidence, and development notes. |
 | [examples/](examples/README.md) | A current fictional project, editable diagrams, and explicitly labeled legacy upgrade examples. |
-| [.yaiml/](.yaiml/) | YAIML's own current project memory, local methods, and retained audit. |
-| [.agents/skills/](.agents/skills/) | Host discovery shortcuts to canonical methods, plus project-local skills. |
+| [.yaiml/](.yaiml/) | YAIML's own current project memory and retained audit. |
+| [.agents/skills/](.agents/skills/) | Host discovery shortcuts to the canonical YAIML methods. |
 
 Repeated skill names are routes to one method. Repeated memory filenames in examples demonstrate those roles in separate fictional projects. Adoption creates your project's facts; it does not import ours. `.github/` contains this repository's publication automation.
 
