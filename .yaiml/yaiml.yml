@@ -6,26 +6,23 @@ yaiml:
     maintainer_guide: MAINTAINER_GUIDE.md
     changes: changes.md
   supporting:
-    concepts: ../docs/CONCEPTS.md
-    prior_art: ../docs/PRIOR_ART.md
-    core_document_family: ../docs/CORE_DOCUMENT_FAMILY.md
-    stable_headers: ../docs/STABLE_HEADERS.md
+    concepts: ../docs/guides/CONCEPTS.md
+    prior_art: ../docs/about/PRIOR_ART.md
+    core_document_family: ../docs/guides/CORE_DOCUMENT_FAMILY.md
     versioning: ../reference/VERSIONING.md
     release: ../docs/development/RELEASE.md
-    ambiguity_and_evidence: ../docs/AMBIGUITY_AND_EVIDENCE.md
-    pruning_and_lifecycle: ../docs/PRUNING_AND_LIFECYCLE.md
-    agent_integration: ../docs/AGENT_INTEGRATION.md
-    context_loading: ../docs/CONTEXT_LOADING.md
+    ambiguity_and_evidence: ../docs/guides/AMBIGUITY_AND_EVIDENCE.md
+    pruning_and_lifecycle: ../docs/guides/PRUNING_AND_LIFECYCLE.md
     yaimlacp: ../reference/YAIMLACP.md
     evaluation: ../docs/evaluation/EVALUATION.md
     ytmmocc_case_study: ../docs/evaluation/case-studies/YTMMOCC.md
     adoption_trial: ../docs/evaluation/case-studies/ADOPTION_TRIAL.md
     cold_start_review: ../docs/evaluation/COLD_START_REVIEW.md
-    adoption_and_upgrades: ../docs/ADOPTION_AND_UPGRADES.md
-    project_independence: ../docs/PROJECT_INDEPENDENCE.md
-    ai_usage: ../docs/AI_USAGE.md
+    adoption_and_upgrades: ../docs/guides/ADOPTION_AND_UPGRADES.md
+    project_independence: ../docs/about/PROJECT_INDEPENDENCE.md
+    ai_usage: ../docs/about/AI_USAGE.md
     bootstrap: ../reference/BOOTSTRAP.md
     skills: ../reference/skills/INDEX.md
     operating_guide: ../reference/YAIML_GUIDE.md
     change_records: ../reference/CHANGE_RECORDS.md
-    skills_lifecycle: ../docs/SKILLS_AND_LIFECYCLE.md
+    skills_lifecycle: ../docs/guides/SKILLS_AND_LIFECYCLE.md

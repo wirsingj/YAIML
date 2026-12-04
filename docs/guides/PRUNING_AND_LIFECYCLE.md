@@ -1,10 +1,10 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: lifecycle-guide
 title: Pruning And Lifecycle
-purpose: Explain how YAIML documents retain, compress, and forget project memory.
-belongs-here: pruning rules, document lifecycles, retention differences, stale-memory guidance.
+purpose: Explain how to select, maintain and prune useful project memory.
+belongs-here: selective context loading, pruning rules, document lifecycles, retention differences, stale-memory guidance.
 not-here: current project priorities, command procedures, complete history, legal advice.
 durability: durable; update when retention or pruning doctrine changes.
 read-with: Core Document Family; Ambiguity And Evidence.
@@ -14,7 +14,26 @@ agent-guidance: Preserve useful continuity without append-only bloat. Keep human
 
 # Pruning And Lifecycle
 
-Pruning accompanies material snapshot updates. Apply the synthesis rules below when [consolidation ownership](../reference/CHANGE_RECORDS.md#decide-whether-to-consolidate) permits; otherwise record corrections and any queued synthesis without rewriting snapshots. A document below its word budget can still contain unnecessary history.
+Pruning accompanies material snapshot updates. Apply the synthesis rules below when [consolidation ownership](../../reference/CHANGE_RECORDS.md#decide-whether-to-consolidate) permits; otherwise record corrections and any queued synthesis without rewriting snapshots. A document below its word budget can still contain unnecessary history.
+
+## Context Loading
+
+[Using YAIML — Start And Select](../../reference/YAIML_GUIDE.md#start-and-select) owns normal loading. Read current core memory once, reuse it while sufficient, and select deeper material by task. The core preserves project knowledge; removing repeated generic rules must not remove project constraints.
+
+| Resource | Trigger |
+| --- | --- |
+| Host instructions, discovery, shared guide and current core memory | Meaningful project work; reuse while current |
+| Change audit | Receipt and all pending records before relying on snapshots; incorporated history only when needed |
+| Skill catalog or host skill metadata | Selecting a named or specialized workflow; either can supply the selection |
+| Canonical skill and required references | Performing that selected workflow |
+| Templates, bootstrap, release and migration details | Creating memory or initializing/updating guidance |
+| Specialist memory and deep evidence/history | A task-relevant constraint, question or claim |
+
+Acquisition and loading differ: local installation keeps the reusable base available offline, without making every body mandatory context. Ordinary tasks need no separate orientation or maintenance skill invocation. Shared rules still apply when their specialized skill is not opened.
+
+When discovery is absent, follow applicable instruction pointers and established core owners in `.yaiml/`, `yaimldocs/`, root or `docs/`. Understand recognized layouts through [Adoption And Updates](ADOPTION_AND_UPGRADES.md#version-awareness). Preserve locations and resolve ambiguity rather than combining families. Paths and references grant no wider read/network permissions.
+
+Examples: a narrow implementation needs current constraints and relevant checks, not the entire upgrade guide. A merge needs actual target/ancestor context and affected audit lineage. A no-op follow-up can reuse current context without rereading or rewriting everything. A broad audit may justify a whole-family read.
 
 ## SoT Lifecycle
 
@@ -34,11 +53,11 @@ Do not preserve every dated result as “evidence.” Keep the consequential cur
 
 “Clean up YAIML”, “compress YAIML”, “compact project memory”, “prune project memory”, and “prune SoT” request the same synthesis over the selected documents. They do not authorize feature changes or new archives.
 
-During ordinary work, clean affected sections; an explicit compression request can justify a wider pass. Respect read-only scope. Re-read concurrent changes and confirm detail is committed or otherwise safely retained before relying on history. Removing sensitive text does not erase prior exposure; see [Security](../SECURITY.md).
+During ordinary work, clean affected sections; an explicit compression request can justify a wider pass. Respect read-only scope. Re-read concurrent changes and confirm detail is committed or otherwise safely retained before relying on history. Removing sensitive text does not erase prior exposure; see [Security](../../SECURITY.md).
 
 ## Concurrent Branches And Review
 
-[Change Records](../reference/CHANGE_RECORDS.md) defers factual synthesis during overlapping or uncertain ownership, preserving a brief synthesis request and immediate navigation repairs. A sole consolidation writer applies compression against current intent/evidence; otherwise report it queued.
+[Change Records](../../reference/CHANGE_RECORDS.md) defers factual synthesis during overlapping or uncertain ownership, preserving a brief synthesis request and immediate navigation repairs. A sole consolidation writer applies compression against current intent/evidence; otherwise report it queued.
 
 Memory travels with the code in each branch. A capability described there applies to that checkout, not automatically to the integration branch or a deployed release. State branch/revision and environment when that distinction affects a claim; avoid routine branch stamps on every paragraph. Proposed direction needs an explicit proposal label until the project's decision authority approves it.
 
@@ -74,7 +93,7 @@ A budget is a review threshold, not a deletion quota. Preserve human direction, 
 
 Look for competing instructions that route every observation into an inbox, append a session summary, or preserve every completed item. Resolve their authority before changing them; relocation into the Maintainer Guide does not fix an instruction that still accumulates history.
 
-A prior local review recorded both frequent-update growth and infrequent-update role drift. Those observations motivate checking the update rule itself; they do not prove that one instruction always wins or that a budget prevents recurrence. [SoTY](../.yaiml/SoTY.md) retains the unresolved evidence questions.
+A prior local review recorded both frequent-update growth and infrequent-update role drift. Those observations motivate checking the update rule itself; they do not prove that one instruction always wins or that a budget prevents recurrence. [SoTY](../../.yaiml/SoTY.md) retains the unresolved evidence questions.
 
 Replace accumulation rules with the synthesis steps above, then compress within scope. A short current priority list can belong in SoT; an ever-growing completed-task list does not. Do not open new “lessons,” “verification,” or supporting documents just to relocate a diary.
 
@@ -88,7 +107,7 @@ Keep actionable procedures and their assumptions. Replace dead commands, moved p
 
 ## Change Record Lifecycle
 
-The core `changes.md` is an intentional retained audit, distinct from volatile current-state memory. Keep concise entries identifying completed changes, paths, rationale, evidence and revision parents under [VERSIONING.md](../reference/VERSIONING.md). Ordinary compression preserves them; explicit project retention/privacy authority governs archiving or consolidation. Load relevant entries rather than the full audit. Material compression itself receives one revision; no-op reviews do not.
+The core `changes.md` is an intentional retained audit, distinct from volatile current-state memory. Keep concise entries identifying completed changes, paths, rationale, evidence and revision parents under [VERSIONING.md](../../reference/VERSIONING.md). Ordinary compression preserves them; explicit project retention/privacy authority governs archiving or consolidation. Load relevant entries rather than the full audit. Material compression itself receives one revision; no-op reviews do not.
 
 ## Self-Unfolded Documents
 

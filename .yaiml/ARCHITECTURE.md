@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.67.b223fa131d9369e8"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: architecture
 title: YAIML Architecture
@@ -39,7 +39,7 @@ Init consumes only reusable guidance and required notices, never source-project 
 | Init / Bootstrap | Setup, acquisition and repair |
 | Templates / prompts | Dormant writing aids / alternative method entry points |
 
-Each fact has one detailed owner. Methods read project facts rather than embed them; native entries are thin routes. Here `.agents/skills/` points to `reference/skills/`; adopters normally keep acquired material in `.yaiml/`. Preserve established layouts and legacy discovery; relative paths resolve from their map. Other hosts use their supported mechanisms. [Core roles](../docs/CORE_DOCUMENT_FAMILY.md) and [adoption compatibility](../docs/ADOPTION_AND_UPGRADES.md) own details.
+Each fact has one detailed owner. Methods read project facts rather than embed them; native entries are thin routes. Here `.agents/skills/` points to `reference/skills/`; adopters normally keep acquired material in `.yaiml/`. Preserve established layouts and legacy discovery; relative paths resolve from their map. Other hosts use their supported mechanisms. [Core roles](../docs/guides/CORE_DOCUMENT_FAMILY.md) and [adoption compatibility](../docs/guides/ADOPTION_AND_UPGRADES.md) own details.
 
 ## Lifecycle
 
@@ -53,7 +53,7 @@ Composition carries one task's scope and evidence through methods. Audit accepts
 
 Diagram output is derived, editable evidence, not another memory owner. Portable format notes are reusable; completed diagrams remain outside acquisition. Packaging defines a recipient handoff using available tools. These methods add no runtime, scheduler or required installation.
 
-Grow specialist memory or local methods only for demonstrated recurring needs; update an existing owner first. Avoid empty artifacts and speculative rules. [Skills lifecycle](../docs/SKILLS_AND_LIFECYCLE.md) owns fuller guidance.
+Grow specialist memory or local methods only for demonstrated recurring needs; update an existing owner first. Avoid empty artifacts and speculative rules. [Skills lifecycle](../docs/guides/SKILLS_AND_LIFECYCLE.md) owns fuller guidance.
 
 ## Evidence And Integration
 
@@ -65,4 +65,4 @@ Files present, configured routes, observed invocation and fresh-session behavior
 
 YAIMLACP uses existing host subagents after scoped affirmative confirmation. It adds no server and claims no MCP interoperability. Skills work single-agent; host controls govern enforceable limits.
 
-`SPEC.md` as normative center, schemas for free-form memory, JSON-LD, conformance machinery, custom file formats and provider implementations remain outside scope. The record frontmatter contract serves external consumers; YAIML adds no parser, SDK, validator or semantic merger. Preserve [licensing](../LICENSE.md), earlier grants and [independence](../docs/PROJECT_INDEPENDENCE.md); tooling, terms and governance changes remain human decisions.
+`SPEC.md` as normative center, schemas for free-form memory, JSON-LD, conformance machinery, custom file formats and provider implementations remain outside scope. The record frontmatter contract serves external consumers; YAIML adds no parser, SDK, validator or semantic merger. Preserve [licensing](../LICENSE.md), earlier grants and [independence](../docs/about/PROJECT_INDEPENDENCE.md); tooling, terms and governance changes remain human decisions.

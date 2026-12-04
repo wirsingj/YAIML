@@ -1,16 +1,15 @@
-<!-- yaiml-revision: 0.67.b223fa131d9369e8 -->
+<!-- yaiml-revision: 0.72.fcf5c6fc92523af2 -->
 # YAIML Examples
 
-These fictional projects show how project-specific memory differs from reusable YAIML guidance. They are examples to read, not files to copy into an unrelated project.
+Start with [Current memory](current-memory/README.md): a fictional workshop showing the four roles, pending corrections and a complete authored offline layout. It is a teaching example, not executed init output or facts to copy into your project.
 
-| Example | What to explore |
+| Location | Use it for |
 | --- | --- |
-| [Current memory](current-memory/README.md) | Four current roles, pending corrections and a complete authored offline layout; explicitly not an executed init result. |
-| [Minimal Notes](minimal-notes/README.md) | A small memory family, agent instructions and a paste-and-go demonstration. |
-| [Canopy Dispatch](canopy-dispatch/docs/SoTD.md) | A larger project's current state, architecture, maintainer procedures and release/trust concerns. Its [discovery map](canopy-dispatch/yaiml.yml) locates the family. |
+| [current-memory/](current-memory/README.md) | Understanding the current memory and record workflow |
+| [diagrams/](diagrams/README.md) | An editable draw.io view, with declared design and inferred connections distinguished |
+| [legacy/minimal-notes/](legacy/minimal-notes/README.md) | A small pre-revision memory family and a paste-and-go demo |
+| [legacy/canopy-dispatch/](legacy/canopy-dispatch/docs/SoTD.md) | A larger pre-revision family with release and trust concerns |
 
-Minimal Notes and Canopy Dispatch intentionally preserve legacy layouts from before revision tracking. They are useful upgrade inputs, not snapshots of the current init output. For a new setup, use [full init](../reference/prompts/init-yaiml.md) or [offline init](../reference/prompts/init-yaiml-offline.md).
+The legacy examples intentionally retain their older layouts and [discovery maps](legacy/canopy-dispatch/yaiml.yml) as upgrade inputs. They do not represent current setup output. Use [full init](../reference/prompts/init-yaiml.md) or [offline init](../reference/prompts/init-yaiml-offline.md) for a new project.
 
-The [editable diagram example](diagrams/README.md) shows a derived draw.io view of Minimal Notes, with declared design and inferred connections kept distinct.
-
-For measured exercises rather than fictional examples, see [evaluation and case studies](../docs/evaluation/EVALUATION.md). Return to the [documentation guide](../docs/README.md) for the convention itself.
+Measured trials belong in [evaluation](../docs/evaluation/EVALUATION.md); the convention is explained in the [documentation guide](../docs/README.md).

@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: comparison-guide
 title: Prior Art
@@ -70,7 +70,7 @@ Such workflows can record decisions and verification too. YAIML's focus is the m
 
 YAIML combines one-prompt setup, reusable skills, current-state synthesis, distinct responsibilities, evidence and uncertainty, selective loading, and pruning into a portable maintenance convention.
 
-The [evidence vocabulary](AMBIGUITY_AND_EVIDENCE.md) makes the difference between intent, inspected implementation, and uncertainty explicit. This is a design choice, not a claim to have invented evidence-aware documentation.
+The [evidence vocabulary](../guides/AMBIGUITY_AND_EVIDENCE.md) makes the difference between intent, inspected implementation, and uncertainty explicit. This is a design choice, not a claim to have invented evidence-aware documentation.
 
 Whether this combination improves a particular team's work enough to justify its cost remains a question to test.
 
@@ -78,4 +78,4 @@ Whether this combination improves a particular team's work enough to justify its
 
 No documented independent adoption or measured productivity effect. No benchmark against any convention named here. No compatibility guarantee with any tool that reads these files.
 
-See [Evaluation](evaluation/EVALUATION.md) for the evidence that would be needed to say more, and [Evidence And Limits](../README.md#evidence-and-limits) for the public status.
+See [Evaluation](../evaluation/EVALUATION.md) for the evidence that would be needed to say more, and [Evidence And Limits](../../README.md#evidence-and-limits) for the public status.

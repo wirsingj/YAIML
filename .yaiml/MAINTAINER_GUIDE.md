@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.67.b223fa131d9369e8"
+yaiml-revision: "0.74.4ba9013cf155560c"
 yaiml: 0.2
 kind: maintainer
 title: YAIML Maintainer Guide
@@ -17,7 +17,7 @@ agent-guidance: Verify command claims when practical. Surface conflicts. Preserv
 
 Include any [pending corrections](changes.md).
 
-Documentation repository; no application build/test suite. [Current do-it review](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) distinguishes observed same-chat invocation, failed/blocked isolated trials and unverified fresh-host behavior. The catalog has sixteen native routes. Loop has assisted same-session use; packaging execution remains unverified. Earlier [publication evidence](../docs/evaluation/COLD_START_REVIEW.md#revision-batch-audit) applies only to its recorded source, not later drafts.
+Documentation repository; no application build/test suite. [Navigation review](../docs/evaluation/COLD_START_REVIEW.md#repository-navigation-review) records source checks and fresh-chat instruction/metadata delivery with orientation use. The [do-it review](../docs/evaluation/COLD_START_REVIEW.md#do-it-first-execution) retains same-chat invocation and failed/blocked trials. The catalog has sixteen native routes; loop has assisted use, packaging execution remains unverified. [Publication evidence](../docs/evaluation/COLD_START_REVIEW.md#publication-and-portfolio-refresh) identifies the published pin; local source checks do not establish fresh-adopter reliability.
 
 ## Review Procedure
 
@@ -25,9 +25,10 @@ Review substantial revisions:
 
 1. **Adopter experience:** start with init alone and no YAIML context; trace public source or labeled draft through bootstrap, local methods and fresh sessions. Check [lifecycle scenarios](../docs/evaluation/EVALUATION.md#one-prompt-skills-lifecycle). Record extra context, reminders and manual repairs as assistance.
 2. **Source project:** keep reusable material in `reference/`, explanation/evaluation/development documents in `docs/`, fictional projects in `examples/` and public direction in root `ROADMAP.md`. Reserve `.yaiml/` for our working context/audit/local methods; discovery may point out to project artifacts. Shared-method changes require adopter and self-use review. Check affected routes, Markdown links/anchors, plain-text paths, commands, reading hints and discovery maps after moves. Preserve historical record bytes and label old paths as history.
-3. **Evidence and retention:** distinguish source checks, internal dogfooding, isolated product trials and independent adoption. Apply [synthesis](../docs/PRUNING_AND_LIFECYCLE.md#sot-lifecycle); remove superseded history without disguising or relocating it.
+3. **Evidence and retention:** distinguish source checks, internal dogfooding, isolated product trials and independent adoption. Apply [synthesis](../docs/guides/PRUNING_AND_LIFECYCLE.md#sot-lifecycle); remove superseded history without disguising or relocating it.
 4. **Package and mechanical review:** check acquired-set links/anchors with source-only files absent, not just in the full checkout. Review document ownership as well as reachability/hashes; check the whole `reference/` tree without `.yaiml/` present, verify embedded revision placeholders, README prompt links and standalone/canonical init parity, and index relevant target docs. Check headers, fences, placeholders, whitespace and sensitive/location values. Parse saved YAML with duplicate-key rejection; verify required receipt fields and single host sections/stamps. Text-extracted links alone cannot validate discovery.
-5. **Final diff:** check scope, licensing and phase boundaries; commit/push when authorized. Report checks and limits.
+5. **Reader introduction:** preserve [README editorial responsibilities](../CONTRIBUTING.md#readme-and-navigation); explain the core before optional workflows. Review the whole entry page after edits, not just the latest topic.
+6. **Final diff:** check scope, licensing and phase boundaries; commit/push when authorized. Report checks and limits.
 
 Use the linked lifecycle scenarios for setup, repair, repeat use, path boundaries and concurrency. Fresh-session trials must disclose preloaded context: no chat history alone does not establish a clean reader. Distinguish configured routes, actual reads, invocation and fresh recall; preserve blocked/failed first outcomes after later fixes.
 
@@ -71,7 +72,7 @@ The shared guide owns ordinary work; skills add specialized methods; prompts/hos
 - [changes.md](changes.md) complete for material iterations under [VERSIONING.md](../reference/VERSIONING.md);
 - [Cold Start Review](../docs/evaluation/COLD_START_REVIEW.md) current after a substantial reader-path revision.
 
-Use [Adoption And Updates](../docs/ADOPTION_AND_UPGRADES.md#discovery-layout-compatibility) for discovery compatibility. Ordinary Markdown edits and path repairs do not require a discovery-version bump. In adopters, a convention refresh preserves local memory and does not copy this repository wholesale.
+Use [Adoption And Updates](../docs/guides/ADOPTION_AND_UPGRADES.md#discovery-layout-compatibility) for discovery compatibility. Ordinary Markdown edits and path repairs do not require a discovery-version bump. In adopters, a convention refresh preserves local memory and does not copy this repository wholesale.
 
 ## Common Failure Modes
 
@@ -89,13 +90,13 @@ Use [Adoption And Updates](../docs/ADOPTION_AND_UPGRADES.md#discovery-layout-com
 
 Preserve [licensing](../LICENSE.md) and prior grants. Maintainer approval governs terms, headers and ownership/trademark/endorsement claims. Obtain professional review before publication.
 
-Follow [SECURITY.md](../SECURITY.md) and [Project Independence](../docs/PROJECT_INDEPENDENCE.md). Preserve the maintainer declaration; exclude confidential material and machine-specific reference locations. Do not turn agent-written notes into legal or security assurances.
+Follow [SECURITY.md](../SECURITY.md) and [Project Independence](../docs/about/PROJECT_INDEPENDENCE.md). Preserve the maintainer declaration; exclude confidential material and machine-specific reference locations. Do not turn agent-written notes into legal or security assurances.
 
 Case studies must retain dates, evidence sources, ownership, and limits. A documentation edit does not revalidate an external repository or store listing. Before a public pilot, verify that the private reporting route in Security still works; do not submit a dummy vulnerability report to test it.
 
 ## Branch Review
 
-Use the [branch workflow](../docs/PRUNING_AND_LIFECYCLE.md#concurrent-branches-and-review) and [record procedure](../reference/CHANGE_RECORDS.md). Check ordinary consolidation, overlap deferral, pending recall, navigation repair, retained history and preparation for review. Preserve unresolved authority. Apply this source project's updates under actual task ownership; acquiring guidance grants no exclusivity.
+Use the [branch workflow](../docs/guides/PRUNING_AND_LIFECYCLE.md#concurrent-branches-and-review) and [record procedure](../reference/CHANGE_RECORDS.md). Check ordinary consolidation, overlap deferral, pending recall, navigation repair, retained history and preparation for review. Preserve unresolved authority. Apply this source project's updates under actual task ownership; acquiring guidance grants no exclusivity.
 
 ## Publication
 

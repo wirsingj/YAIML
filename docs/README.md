@@ -1,41 +1,29 @@
-<!-- yaiml-revision: 0.48.57e622f47b1fbd54 -->
+<!-- yaiml-revision: 0.73.34335371b90148b2 -->
 # YAIML Documentation
 
-These pages explain YAIML, how its documents fit together and what we've tested. You do not need to read them all before getting started.
+Start with [setup](../reference/prompts/init-yaiml.md) or the [current example](../examples/current-memory/README.md). The pages here explain the convention and its evidence; they are optional reading alongside the reusable methods.
 
-To use YAIML in a project, start with [full init](../reference/prompts/init-yaiml.md) or [offline init](../reference/prompts/init-yaiml-offline.md). To see what project memory looks like, explore the [examples](../examples/README.md).
+## Learn And Use
 
-## Read The Standard
+| Guide | What it answers |
+| --- | --- |
+| [Concepts](guides/CONCEPTS.md) | What does YAIML preserve, and what are its tradeoffs? |
+| [Adoption and updates](guides/ADOPTION_AND_UPGRADES.md) | How do setup, host instructions, discovery and upgrades work? |
+| [Memory files and headers](guides/CORE_DOCUMENT_FAMILY.md) | Which document owns a fact, and how should readers find it? |
+| [Context and maintenance](guides/PRUNING_AND_LIFECYCLE.md) | What should an agent read, retain, update or prune? |
+| [Evidence and uncertainty](guides/AMBIGUITY_AND_EVIDENCE.md) | How should intent, checks, disagreement and unknowns be recorded? |
+| [Skills and project lifecycle](guides/SKILLS_AND_LIFECYCLE.md) | When do specialized methods and supporting memory help? |
 
-For a fuller picture, these pages fit together in this order:
+The agent instructions live in [reference/](../reference/README.md): the shared operating guide, methods, setup prompts and templates. These explanatory pages are not another installation package.
 
-1. [Concepts](CONCEPTS.md): what YAIML preserves, why it exists and its tradeoffs.
-2. [Core document family](CORE_DOCUMENT_FAMILY.md) and [stable headers](STABLE_HEADERS.md): what belongs where and how readers orient themselves.
-3. [Evidence and uncertainty](AMBIGUITY_AND_EVIDENCE.md): intent, verified results, disagreement and unknowns.
-4. [The working loop](../reference/YAIML_GUIDE.md), [context loading](CONTEXT_LOADING.md) and [pruning](PRUNING_AND_LIFECYCLE.md): keeping memory useful during ordinary work.
-5. [Skills and project lifecycle](SKILLS_AND_LIFECYCLE.md): optional methods, composition and growth.
-6. [Revision guidance](../reference/VERSIONING.md) and [change records](../reference/CHANGE_RECORDS.md): preserving changes across contributors without confusing memory with a log.
+## Evidence And Development
 
-[Prior art](PRIOR_ART.md) puts these choices alongside existing documentation approaches. This reading path connects the maintained documents; it is not a separate specification or a requirement to adopt everything.
+- [Review evidence and limits](evaluation/COLD_START_REVIEW.md), [evaluation method](evaluation/EVALUATION.md) and [case studies](evaluation/case-studies/).
+- [Roadmap](../ROADMAP.md), [contributing](../CONTRIBUTING.md) and [publication procedure](development/RELEASE.md).
+- [Historical intent-record prototype](development/INTENT_LOG_PROTOTYPE.md), retained as design/evaluation history.
 
-## Set Up Or Update
+## Background
 
-- [Adoption and updates](ADOPTION_AND_UPGRADES.md): discovery, existing projects, source selection and internal mirrors.
-- [Agent integration](AGENT_INTEGRATION.md): connecting project instructions to memory.
+[Prior art](about/PRIOR_ART.md) · [Project independence](about/PROJECT_INDEPENDENCE.md) · [AI assistance](about/AI_USAGE.md)
 
-The actual reusable methods, prompts and templates live in [reference/](../reference/), including the [operating guide](../reference/YAIML_GUIDE.md), [skill catalog](../reference/skills/INDEX.md), [revision guidance](../reference/VERSIONING.md) and [change-record rules](../reference/CHANGE_RECORDS.md). Init acquires that defined reference set, not this documentation tree.
-
-## Evaluate It
-
-- [Evaluation method and trial material](evaluation/EVALUATION.md): a case-study template, cold-start comparisons and recorded trials.
-- [Review evidence and limits](evaluation/COLD_START_REVIEW.md): what has actually been checked.
-- [Case studies and adoption exercises](evaluation/case-studies/): maintainer-run evidence, not proof of independent adoption.
-
-## Develop YAIML
-
-- [Roadmap](../ROADMAP.md) and [contributing](../CONTRIBUTING.md).
-- [YAIML publication guidance](development/RELEASE.md): this repository's release process, not an adopting project's.
-- [Historical intent-record prototype](development/INTENT_LOG_PROTOTYPE.md): design exploration, not current setup instructions.
-- [AI assistance disclosure](AI_USAGE.md) and [project independence](PROJECT_INDEPENDENCE.md).
-
-This repository also uses YAIML to manage its own development. Its current state, architecture summary, maintainer notes and retained change records live in [.yaiml/](../.yaiml/). That is contributor context, not another place to look for product documentation. Discovery can point to documents here without making them part of the memory folder.
+YAIML's own development memory and audit live in [.yaiml/](../.yaiml/). Contributors use that context; adopters receive the reusable reference material and create their own project facts.

@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.67.b223fa131d9369e8"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: evaluation-guide
 title: Evaluation And Case Studies
@@ -7,7 +7,7 @@ purpose: Provide lightweight ways to gather real evidence about YAIML without in
 belongs-here: real-project case-study template, cold-start comparison method, evaluation dimensions, limitations.
 not-here: fabricated metrics, adoption claims, academic benchmark suite, competitive claims against unreviewed tools.
 durability: durable but experimental; update when real evaluations reveal better questions.
-read-with: SoTY; Cold Start Review; Context Loading.
+read-with: SoTY; Cold Start Review; Pruning And Lifecycle.
 update-when: case studies are run, evaluation dimensions change, or evidence standards improve.
 agent-guidance: Record limitations honestly. Do not turn one small test into universal proof.
 ---

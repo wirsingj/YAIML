@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.72.fcf5c6fc92523af2"
 yaiml: 0.2
 kind: adoption-update-guide
 title: YAIML Adoption And Updates
@@ -7,7 +7,7 @@ purpose: Define evidence-based first-time adoption, existing YAIML updates, and 
 belongs-here: adoption workflow, update workflow, discovery-protocol guidance, practical prompts.
 not-here: project-specific state, command procedures, implementation tooling, service design.
 durability: durable; update when YAIML adoption, update, or version-awareness guidance changes.
-read-with: Bootstrap; Core Document Family; Agent Integration.
+read-with: Bootstrap; Core Document Family; Skills And Project Lifecycle.
 update-when: discovery protocol, adoption expectations, or update rules change.
 agent-guidance: Preserve repository-specific truth. Do not replace mature documents with generic templates. Treat YAIML as the canonical name.
 ---
@@ -18,7 +18,7 @@ YAIML keeps shared project context and reusable methods in ordinary files. One p
 
 ## Version Awareness
 
-`yaiml.yml` locates core and supporting documents; its version identifies discovery layout, not guidance freshness. The portable [bootstrap](../reference/BOOTSTRAP.md) supplies product identity/status. Record those and the resolved source commit in the target's Maintainer Guide. Adopters never need this source project's release plans. [VERSIONING.md](../reference/VERSIONING.md) defines project-local stamps and the audit.
+`yaiml.yml` locates core and supporting documents; its version identifies discovery layout, not guidance freshness. The portable [bootstrap](../../reference/BOOTSTRAP.md) supplies product identity/status. Record those and the resolved source commit in the target's Maintainer Guide. Adopters never need this source project's release plans. [VERSIONING.md](../../reference/VERSIONING.md) defines project-local stamps and the audit.
 
 Recommended shape for new adopters:
 
@@ -41,7 +41,7 @@ Paths resolve from the map's directory, `.yaiml/` for new adoption; preserve est
 
 Keep machine-specific paths, drive names, user-profile paths, `file://` URIs, localhost URLs, and private workspace URLs out of versioned guidance. Supply private reference locations through the human request or non-versioned configuration. A stable, team-approved public reference may be recorded when requested.
 
-No YAIML parser is required or built here. Memory bodies stay free-form Markdown; the [record schema and external validation contract](../reference/CHANGE_RECORDS.md#record-schema-and-external-validation-contract) names stable integration points for external tools. Coordination handoffs describe message meaning without requiring a parser.
+No YAIML parser is required or built here. Memory bodies stay free-form Markdown; the [record schema and external validation contract](../../reference/CHANGE_RECORDS.md#record-schema-and-external-validation-contract) names stable integration points for external tools. Coordination handoffs describe message meaning without requiring a parser.
 
 ## Default Placement
 
@@ -49,7 +49,7 @@ For new adoption without an established memory home, use project-root `.yaiml/` 
 
 Preserve useful existing files and locations, including root, `docs/` or mixed layouts, unless relocation is confirmed. Additions follow the established memory home; index actual paths without duplicating owners. Inspect directory/file collisions and symlinks before writing; select a nonconflicting location and report it. The folder default changes neither discovery shape nor version.
 
-On re-init, offer consolidation into `.yaiml/` even when guidance is unchanged. Follow the saved [Relocate Memory procedure](../reference/BOOTSTRAP.md#existing-layout-and-repeat-init): inspect ownership and consumers, present exact moves/reference repairs and impacts, then obtain affirmative confirmation. Reuse valid scoped approval; honor explicit standing placement preferences and skip already-consolidated setups. Decline/no answer preserves locations while independent in-place refresh continues. Move only approved files, preserve knowledge and concurrent work, repair references and verify scope. Unrelated documents, discovery layout and host instruction locations do not move with memory.
+On re-init, offer consolidation into `.yaiml/` even when guidance is unchanged. Follow the saved [Relocate Memory procedure](../../reference/BOOTSTRAP.md#existing-layout-and-repeat-init): inspect ownership and consumers, present exact moves/reference repairs and impacts, then obtain affirmative confirmation. Reuse valid scoped approval; honor explicit standing placement preferences and skip already-consolidated setups. Decline/no answer preserves locations while independent in-place refresh continues. Move only approved files, preserve knowledge and concurrent work, repair references and verify scope. Unrelated documents, discovery layout and host instruction locations do not move with memory.
 
 ## Discovery Layout Compatibility
 
@@ -96,13 +96,39 @@ Future incompatible guidance must explain what changed, what can stay unchanged,
 
 ## First-Time Adoption
 
-Choose one single-paste peer: [networked init](../reference/prompts/init-yaiml.md) for the complete method package, or [offline init](../reference/prompts/init-yaiml-offline.md) for embedded minimal memory and records with no retrieval. Networked init defaults to exact tag `refs/tags/latest`, peeled once to its commit. The public-ready tag can move; installed provenance records the resolved commit. `main` is only for explicitly requested testing. If that exact tag is unavailable or ambiguous, report incomplete acquisition without a same-named branch or other fallback. A development revision becomes available through default acquisition when the latest tag reaches it. It names https://github.com/wirsingj/YAIML as the default upstream; an unfamiliar agent needs no prior YAIML knowledge or installed skills. It executes [Bootstrap](../reference/BOOTSTRAP.md) immediately, acquiring one revision's base resources. A local checkout, snapshot, fork or other source requires an explicit user request within its stated scope, never mere workspace presence or a recorded path. [Acquisition policy](../reference/BOOTSTRAP.md#resolve-and-acquire) also governs refresh and missing resources.
+Choose one single-paste peer: [networked init](../../reference/prompts/init-yaiml.md) for the complete method package, or [offline init](../../reference/prompts/init-yaiml-offline.md) for embedded minimal memory and records with no retrieval. Networked init defaults to exact tag `refs/tags/latest`, peeled once to its commit. The public-ready tag can move; installed provenance records the resolved commit. `main` is only for explicitly requested testing. If that exact tag is unavailable or ambiguous, report incomplete acquisition without a same-named branch or other fallback. A development revision becomes available through default acquisition when the latest tag reaches it. It names https://github.com/wirsingj/YAIML as the default upstream; an unfamiliar agent needs no prior YAIML knowledge or installed skills. It executes [Bootstrap](../../reference/BOOTSTRAP.md) immediately, acquiring one revision's base resources. A local checkout, snapshot, fork or other source requires an explicit user request within its stated scope, never mere workspace presence or a recorded path. [Acquisition policy](../../reference/BOOTSTRAP.md#resolve-and-acquire) also governs refresh and missing resources.
 
 Bootstrap preserves useful target documentation, grounds distinct memory roles in evidence, saves a complete local base and connects supported host instructions and native skill discovery. The base supports ordinary offline work; extra reference docs/methods are acquired for concrete needs. Copying files differs from loading their bodies into context. No user-managed downloads, extra workflow pastes or runtime installation are required.
 
 An unpublished development layout cannot be retrieved through the official public URL. Missing access, writes or host support yields explicit partial setup, with working guidance preserved and actionable gaps. Do not silently fall back to another source; a user-requested alternative can resolve missing access. Configuration alone is not fresh-session evidence.
 
-[Agent Integration](AGENT_INTEGRATION.md) owns host routing; [Core Document Family](CORE_DOCUMENT_FAMILY.md) owns facts; [Skills And Project Lifecycle](SKILLS_AND_LIFECYCLE.md) explains ownership and growth. Saving YAIMLACP or skills does not authorize delegation.
+The [agent integration section](#agent-integration) explains host routing; [Core Document Family](CORE_DOCUMENT_FAMILY.md) owns facts; [Skills And Project Lifecycle](SKILLS_AND_LIFECYCLE.md) explains ownership and growth. Saving YAIMLACP or skills does not authorize delegation.
+
+## Agent Integration
+
+Repository instruction files tell later sessions which memory files to read and maintain; they do not transfer one chat's internal state to another. [Bootstrap — Connect Future Sessions](../../reference/BOOTSTRAP.md#connect-future-sessions) owns route inspection, supported native entries, argument forwarding, activation checks and the copyable pointer.
+
+### Keeping Responsibilities Clear
+
+| Owner | Content |
+| --- | --- |
+| Host/project instructions | Tool permissions, response style, branch/review policy and the shared-guide pointer |
+| Shared operating guide | Ordinary context, evidence and maintenance loop |
+| Project memory | Current facts, constraints, decisions, procedures and scoped evidence |
+| Canonical specialized skills | Additional methods for matching requests |
+| Native skill entries | Names/descriptions and routes with unchanged user arguments |
+
+Keep supported root/nested tool entry points, unrelated rules and subproject scope. Multiple tools can share one memory family. A new provider does not require copying project facts or generic rules into another family.
+
+### Suggested Pointer
+
+Use [Bootstrap's pointer](../../reference/BOOTSTRAP.md#connect-future-sessions), adapted to actual paths. It explicitly reads/follows the shared guide and preserves the coordination reminder. A bare link is insufficient; repeated init repairs the existing section rather than appending another. Stricter local rules and unique project constraints survive consolidation.
+
+### What Activation Establishes
+
+A pasted init can execute before native skills exist. Supported native registration improves discovery; file-based instructions remain useful when a native menu is unavailable. Native syntax is host-specific.
+
+Distinguish saved resources, connected instructions and observed fresh-session use. Failed persistent writes or required host settings remain explicit gaps. A reminder from the human is assistance, not proof that the saved route worked. [Evaluation](../evaluation/EVALUATION.md#one-prompt-skills-lifecycle) owns realistic startup and ordinary-work checks.
 
 ## Security Review: Retrieval And Internal Mirrors
 
@@ -112,15 +138,15 @@ An unpublished development layout cannot be retrieved through the official publi
 
 **Internal hosting:** fork or mirror the repository inside the organization, review the copied content and notices, and create an internally reviewed immutable ref. Supply the complete init prompt through your approved channel with an explicit request such as: “Initialize YAIML from our approved internal mirror at <organization-provided source>, ref <reviewed internal ref>; use no public upstream for this operation.” The existing explicit-source mechanism resolves that source/ref once and uses it for bootstrap and all resources. If an alternative repository has no requested ref, its default branch is resolved once; security-controlled adoption should always specify the reviewed ref. Maintain the mirror through the organization's separate review process; YAIML performs no automatic synchronization. Keep private mirror addresses in the request or unversioned workspace configuration, not public guidance.
 
-**Later work:** ordinary tasks use installed local files and perform no upstream retrieval. A provenance note alone never authorizes another acquisition or makes a mirror the persistent default. To cover later refreshes, explicitly state a standing source/ref restriction in project instructions; otherwise repeat the override on each acquisition request. Installed methods still defer to stricter project/host policies. The [offline init](../reference/prompts/init-yaiml-offline.md) retrieves nothing ever: its entire minimal payload and notice are pasted, with no skills fetched. Obtain that prompt before entering an air-gapped environment. A later full upgrade requires a separate request under the applicable policy.
+**Later work:** ordinary tasks use installed local files and perform no upstream retrieval. A provenance note alone never authorizes another acquisition or makes a mirror the persistent default. To cover later refreshes, explicitly state a standing source/ref restriction in project instructions; otherwise repeat the override on each acquisition request. Installed methods still defer to stricter project/host policies. The [offline init](../../reference/prompts/init-yaiml-offline.md) retrieves nothing ever: its entire minimal payload and notice are pasted, with no skills fetched. Obtain that prompt before entering an air-gapped environment. A later full upgrade requires a separate request under the applicable policy.
 
 **Data boundary:** YAIML adds no network client. Your selected agent and provider may process project content under their own policies even when YAIML makes no retrieval; approve the host and enforce network/data controls independently. Local memory does not guarantee local inference.
 
 ## Existing YAIML Update
 
-For an early installation without skills, paste the complete current [Init YAIML](../reference/prompts/init-yaiml.md) into the existing project's agent session. The seed supplies source resolution and bootstrap without depending on an installed refresh skill, catalog or recorded source. It recognizes existing memory and acquires the missing methods from the public reference. Explicitly request an alternative when needed, for example a local snapshot for unpublished development.
+For an early installation without skills, paste the complete current [Init YAIML](../../reference/prompts/init-yaiml.md) into the existing project's agent session. The seed supplies source resolution and bootstrap without depending on an installed refresh skill, catalog or recorded source. It recognizes existing memory and acquires the missing methods from the public reference. Explicitly request an alternative when needed, for example a local snapshot for unpublished development.
 
-Once a usable source and current methods are installed, “update YAIML” selects [yaiml-refresh](../reference/skills/yaiml-refresh/SKILL.md). Reapplying init selects the same reconciliation. Updating the project's current facts selects `yaiml-maintain`. Keep these operations distinct.
+Once a usable source and current methods are installed, “update YAIML” selects [yaiml-refresh](../../reference/skills/yaiml-refresh/SKILL.md). Reapplying init selects the same reconciliation. Updating the project's current facts selects `yaiml-maintain`. Keep these operations distinct.
 
 These are adopter instructions. In this source project, contributor instructions govern authoring `reference/` and maintaining `.yaiml/`; consumer prompts need no source-project exception. Its roadmap, publication policies and project-specific skills are not adopter defaults; improving them alone does not update the distributed product.
 
@@ -130,13 +156,13 @@ Preserve local methods and project knowledge. Apply compatible changes, reconcil
 
 Convention refresh stays within documentation/method scope and preserves project license, notices, privacy and retention. It grants no application work, broad reorganization, branch mutation or delegation. Existing-layout relocation follows its separate scoped authority. Unknown map fields and mature roles remain intact.
 
-Add the fourth core role in place and establish revision tracking prospectively using [the legacy transition](../reference/VERSIONING.md#adopt-from-older-yaiml). Preserve existing audit records and legacy version labels, report unknown earlier history, and check consumers before adding a map role. A pointer can expose the role without changing a restrictive discovery format.
+Add the fourth core role in place and establish revision tracking prospectively using [the legacy transition](../../reference/VERSIONING.md#adopt-from-older-yaiml). Preserve existing audit records and legacy version labels, report unknown earlier history, and check consumers before adding a map role. A pointer can expose the role without changing a restrictive discovery format.
 
 Review the upgrade for preserved decisions, open questions, local protections and unfinished work, then check that the catalog, method bodies and host routes are reachable. Existing memory in `docs/` or at the root remains there unless relocation is approved; the new `.yaiml/` default does not require starting over. A new session should discover the installed skills and recover project context. File installation alone does not establish that behavior.
 
 If host permissions block native skill entries, report partial setup and preserve usable instruction/catalog routes. After the user grants the required access through the host's supported controls, rerun init to repair the missing entries. Do not bypass a denied write or describe file-based use as verified native registration.
 
-The optional [update prompt](../reference/prompts/update-yaiml.md) routes to the same method. A current bootstrap request supplies acquisition instructions, not embedded copies of every resource.
+The [prompt reference](../../reference/prompts/README.md#after-setup) includes a request for the same update method. A current bootstrap request supplies acquisition instructions, not embedded copies of every resource.
 
 ### Correcting An Incomplete Adoption
 
@@ -146,13 +172,13 @@ Add missing reusable guidance, repair unreachable bodies and stale instructions,
 
 ## Change Records And Consolidation
 
-An ordinary networked update or re-pasted init acquires the record workflow from the public-ready `refs/tags/latest` tag; no mode selection is required. Testing an unpublished revision requires an explicitly requested snapshot/ref. Offline init establishes minimal records without retrieval. [Change Records](../reference/CHANGE_RECORDS.md#transition-and-recovery) preserves existing paths, inline audit history, records, receipts and stricter local rules, and retires obsolete mode flags after reconciling their meaning. Unknown history remains unknown.
+An ordinary networked update or re-pasted init acquires the record workflow from the public-ready `refs/tags/latest` tag; no mode selection is required. Testing an unpublished revision requires an explicitly requested snapshot/ref. Offline init establishes minimal records without retrieval. [Change Records](../../reference/CHANGE_RECORDS.md#transition-and-recovery) preserves existing paths, inline audit history, records, receipts and stricter local rules, and retires obsolete mode flags after reconciling their meaning. Unknown history remains unknown.
 
 Normal work consolidates when task ownership permits; overlapping or uncertain ownership defers factual snapshot updates while preserving pending corrections and repairing navigation. An ordinary request to prepare changes for review uses the existing Git skill. Core-only consumers must account for pending records before claiming current state. No worker, hook, runtime or publication permission is added.
 
 ## Normal Implementation Work
 
-Ask for the work normally. [Connected instructions](AGENT_INTEGRATION.md) carry routine reading and maintenance; refreshing against an external YAIML reference is a separate action.
+Ask for the work normally. [Connected instructions](#agent-integration) carry routine reading and maintenance; refreshing against an external YAIML reference is a separate action.
 
 Refresh existing pointers with [concurrent-branch maintenance](PRUNING_AND_LIFECYCLE.md#concurrent-branches-and-review), preserving the target project's branch and review policy. A convention refresh does not authorize broad memory reorganization or branch operations.
 
@@ -168,13 +194,4 @@ For an authorized publication pass, record the source revision or snapshot diges
 
 ## Maintenance Prompts
 
-Skills own the methods. These optional prompts route to the same skills; ordinary requests and supported native commands need no extra paste. See the [catalog](../reference/skills/INDEX.md) for argument-bearing tasks such as `yaiml-to-do 10`.
-
-| Need | Prompt |
-| --- | --- |
-| Orient a session | [Hydrate](../reference/prompts/hydrate-agent-session.md) |
-| Record material changes | [Update project memory](../reference/prompts/update-project-memory.md) |
-| Check claims against reality | [Audit](../reference/prompts/audit-against-reality.md) |
-| Remove repetition and stale state | [Compress](../reference/prompts/compress-project-memory.md) |
-| Compare with a newer reference | [Update YAIML](../reference/prompts/update-yaiml.md) |
-| Apply an approved change in direction | [Realign](../reference/prompts/major-project-realignment.md) |
+Use ordinary requests or the installed skills; no extra paste is required. The [prompt reference](../../reference/prompts/README.md#after-setup) collects common requests in one place. The [skill catalog](../../reference/skills/INDEX.md) covers the full collection and arguments such as `yaiml-to-do 10`.

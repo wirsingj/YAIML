@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.47.a709c1ceed90c210 -->
+<!-- yaiml-revision: 0.73.34335371b90148b2 -->
 # Contributing to YAIML
 
 YAIML is an early public context and project management convention: one prompt establishes project memory and reusable skills, ordinary work maintains that context, and optional named workflows provide more control.
@@ -23,6 +23,12 @@ The value of YAIML is the convention for preserving project understanding, not t
 - Keep `yaiml.yml` as a tiny discovery protocol, not a schema for Markdown memory documents or a local-reference store.
 - Preserve mature repository-specific YAIML documents during upgrades; do not replace them with generic templates.
 - Report contradictions instead of smoothing them into confident prose.
+
+## README And Navigation
+
+The root README is a durable introduction for anyone arriving with only the repository link, including individual users and teams evaluating adoption. Keep its purpose, intentions, core files, everyday working loop, setup, tool/data/license boundaries, repository map and evidence limits understandable without a follow-up explanation from the maintainer. Links provide depth; they must not substitute for explaining the fundamentals on the page.
+
+Revise that narrative when product meaning, behavior or a demonstrated reader need changes. A new skill or a recent chat topic does not by itself justify restructuring it or displacing the core explanation. Keep representative workflows in the README and the full inventory in the catalog; keep detailed procedures with their existing owners. Check the complete reader journey after edits. Concision serves understanding, not a target of making every revision shorter.
 
 ## Licensing
 
