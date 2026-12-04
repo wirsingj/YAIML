@@ -1,5 +1,5 @@
 ---
-yaiml-revision: "0.70.082a61041a664c50"
+yaiml-revision: "0.77.275456c83dc849cc"
 role: release-identity
 title: YAIML Release
 purpose: Identify YAIML's product release and source-maintainer publication readiness.
@@ -30,4 +30,4 @@ The maintainer's 1:1 workflow batches work on revision-cycle branches rather tha
 
 The workflow serializes its runs, reads live main rather than an older event commit, and creates or updates only the latest tag with job-scoped contents-write permission. It uses no checkout or third-party action. Repository rules or token restrictions can block it; report failure instead of bypassing protections. This is source maintenance, never an adopter dependency or copied release procedure.
 
-On 2026-10-31, [PR #5](https://github.com/wirsingj/YAIML/pull/5) merged this batch at `02735018d0248cede9437bf86e236d1a72553592` before the numeric-label approval arrived. The [latest workflow](https://github.com/wirsingj/YAIML/actions/runs/41201044666) succeeded; all 41 public README/license/reference files matched their Git blobs at that commit. The 0.6.0 label is a follow-up to that verified publication, not evidence of new agent behavior. [Review evidence](../evaluation/COLD_START_REVIEW.md#revision-batch-audit) retains the tested scope and earlier baselines. Fresh-session setup/upgrade acceptance and broader-host evidence remain pending.
+On 2026-10-31, [PR #5](https://github.com/wirsingj/YAIML/pull/5) merged this batch at `02735018d0248cede9437bf86e236d1a72553592` before the numeric-label approval arrived. The [latest workflow](https://github.com/wirsingj/YAIML/actions/runs/41201044666) succeeded; all 41 public README/license/reference files matched their Git blobs at that commit. The 0.6.0 label is a follow-up to that verified publication, not evidence of new agent behavior. [Review evidence](../evaluation/reports/SOURCE_AND_PUBLICATION.md#revision-batch-audit) retains the tested scope and earlier baselines. Fresh-session setup/upgrade acceptance and broader-host evidence remain pending.

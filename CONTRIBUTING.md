@@ -1,4 +1,4 @@
-<!-- yaiml-revision: 0.73.34335371b90148b2 -->
+<!-- yaiml-revision: 0.76.3f67d866719186bc -->
 # Contributing to YAIML
 
 YAIML is an early public context and project management convention: one prompt establishes project memory and reusable skills, ordinary work maintains that context, and optional named workflows provide more control.
@@ -7,7 +7,7 @@ Contributions should make the convention clearer, more useful, easier to apply, 
 
 This repository both develops YAIML and uses it. [reference/](reference/) contains the reusable product; [docs/](docs/README.md) explains it and records evaluation evidence; [examples/](examples/README.md) illustrates it. The [roadmap](ROADMAP.md) is public project direction. Only our working context, change records and project-local methods belong in `.yaiml/`. An agent-readable header does not make a product document project memory. [Architecture](.yaiml/ARCHITECTURE.md) owns that boundary; [Bootstrap](reference/BOOTSTRAP.md#resolve-and-acquire) identifies the adoption set. Our policies, release process and completed examples do not become adopter defaults.
 
-The value of YAIML is the convention for preserving project understanding, not the volume of documents around it. Favor refinement over expansion.
+Organizational cleanup should make useful information easier to find and maintain. Preserve distinct facts, rationale, evidence and constraints; consolidate true repetition and justify removals by actual redundancy, demonstrable obsolescence or explicit retirement. Age, length and file count alone are not reasons to delete information. Keep enough explanation for the reader to understand the project without reconstructing it from scattered links.
 
 ## Ground Rules
 

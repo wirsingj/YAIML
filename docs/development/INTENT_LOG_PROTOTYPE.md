@@ -1,16 +1,16 @@
 ---
-yaiml-revision: "0.47.a709c1ceed90c210"
+yaiml-revision: "0.77.275456c83dc849cc"
 role: experiment
 title: Intent Records For Concurrent Memory
 purpose: Preserve the tested prototype, tradeoffs and remaining adoption questions.
 not-here: An activated product default, code merger or production migration procedure.
-durability: Review proposal; promote only after lifecycle evidence and maintainer direction.
-update-when: Prototype evidence or adoption decisions change.
-agent-guidance: This source-project experiment grants no adopter configuration or execution authority.
+durability: Historical experiment; preserve the tested method and its evidence limits.
+update-when: Correcting historical evidence or repairing references, not when current procedures change.
+agent-guidance: Read to interpret the linked trial; use CHANGE_RECORDS for current procedures. This experiment grants no execution authority.
 ---
 # Intent Records For Concurrent Memory
 
-**Status: historical isolated prototype.** The later [opt-in lifecycle trial](../evaluation/COLD_START_REVIEW.md#opt-in-team-mode-lifecycle) refined this design. The current [record procedure](../../reference/CHANGE_RECORDS.md) prototypes one workflow without a mode switch. [Trial evidence](../evaluation/COLD_START_REVIEW.md#intent-record-prototype) compares five ordinary tasks against the earlier merge experiment. The source project's normal maintenance still follows [Using YAIML](../../reference/YAIML_GUIDE.md).
+**Status: historical isolated prototype.** The later [opt-in lifecycle trial](../evaluation/reports/CONCURRENCY_AND_RECORDS.md#opt-in-team-mode-lifecycle) refined this design. The current [record procedure](../../reference/CHANGE_RECORDS.md) defines one workflow without a mode switch. [Trial evidence](../evaluation/reports/CONCURRENCY_AND_RECORDS.md#intent-record-prototype) compares five ordinary tasks against the earlier merge experiment. The source project's normal maintenance follows [Using YAIML](../../reference/YAIML_GUIDE.md).
 
 ## Tested Method
 

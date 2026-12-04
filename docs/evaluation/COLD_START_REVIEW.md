@@ -1,467 +1,231 @@
 ---
-yaiml-revision: "0.74.4ba9013cf155560c"
+yaiml-revision: "0.77.275456c83dc849cc"
 yaiml: 0.2
 role: review
-title: Cold Start Review
-purpose: Current review of standalone understanding, compaction, security boundaries, and adoption readiness.
-belongs-here: cold-start findings, compaction evidence, security and platform acceptance gaps.
-not-here: permanent architecture, command reference, implementation promises.
-durability: current review note; replace after major repository shifts.
-read-with: SoTY; Architecture; Maintainer Guide.
-update-when: adoption or persistent-instruction changes materially affect first-time or future-session behavior.
-agent-guidance: Treat this as review evidence, not a normative source. Verify current files before relying on it.
+title: Current Evidence And Open Gaps
+purpose: Explain what YAIML evidence supports and route readers to complete trial reports.
+belongs-here: Current synthesis, unresolved acceptance gaps and evidence navigation.
+not-here: Repeated trial narratives, operating instructions or universal reliability claims.
+durability: Update the synthesis as evidence changes; retain the underlying reports.
+read-with: Evaluation Methods And Acceptance.
+update-when: New evidence changes a conclusion, an acceptance gap or reader navigation.
+agent-guidance: Keep failures and contrary evidence visible; attribute results to their actual source and conditions.
 ---
 
-# Cold Start Review
+<a id="cold-start-review"></a>
 
-## Repository Navigation Review
+# Current Evidence And Open Gaps
 
-On 2026-12-04, the maintainer requested a clearer repository and a durable introduction that works for anyone arriving with only its link. Documentation groups six reader guides, background, evaluation and development; three smaller guides were merged into their owners, six prompt wrappers became one reference, and older teaching families moved under `examples/legacy/`. The README explains intentions, core files, everyday use and setup before specialized workflows, then covers tool/team/data/license boundaries and the repository map. Contributor guidance preserves those fundamentals across later changes.
+YAIML has bounded evidence for setup, repository-carried context, ordinary maintenance and recall in Codex CLI, alongside failed and blocked attempts. It remains an early experiment. These results do not establish independent adoption, general reliability, human usability, productivity gains or token savings.
 
-The layout revision checked four discovery maps with duplicate-key rejection, sixteen native routes and the 28-resource acquisition set in default/custom homes without source-only dependencies. It preserved merged guide bodies and legacy example facts. The README revision checked 360 active Markdown links/anchors, including 37 in the README, and parsed table/fence structure. Commit preparation rechecked 363 links after memory reconciliation, both init forms' parity/placeholders/notices, package closure, recorded iteration boundaries and retained-record integrity. Canonical methods, templates, setup prompts and legal notices remain unchanged. Historical diagram paths retain their original Git snapshot attribution.
+This page summarizes the evidence and its limits. [Evaluation methods](EVALUATION.md) provides trial designs and acceptance criteria. The [reports below](#complete-report-index) retain the original conditions, revisions, costs, failures, repairs and unresolved questions; grouping them does not rerun or upgrade their evidence.
 
-This chat received project instructions and native YAIML skill metadata; orientation was actually read and used. That establishes host delivery here, not execution of every skill, native-menu behavior or independent adopter reliability. The review is editorial/source verification with structural Markdown rendering, not a human reader trial, GitHub visual inspection, organizational approval or publication. Authorized commit preparation reconciles the completed source records into current memory and its receipt; earlier records preserve the authoring-time deferral. Local configuration remains outside the batch.
+## What Has Been Observed
 
-## Publication And Portfolio Refresh
+| Question | Evidence | What remains uncertain |
+| --- | --- | --- |
+| Can setup produce usable memory and methods? | [Clean CLI lifecycle](reports/ADOPTION_AND_MAINTENANCE.md#clean-cli-lifecycle-trial) and [published bootstrap](reports/ADOPTION_AND_MAINTENANCE.md#published-bootstrap-and-ordinary-sessions) tested specific older sources. | Current init and adapted-copy repair need clean behavioral replay. The [recent repair failed](reports/ADOPTION_AND_MAINTENANCE.md#do-it-first-execution): invalid YAML, a wrong receipt field and duplicate host instructions. Offline initialization was blocked before writes; both workers had inherited source context. |
+| Can ordinary work preserve decisions and recall them later? | [Workshop planning](reports/ADOPTION_AND_MAINTENANCE.md#published-non-software-workshop-trial), [ordinary requests](reports/ADOPTION_AND_MAINTENANCE.md#ordinary-project-request) and [verification-status trials](reports/ADOPTION_AND_MAINTENANCE.md#verification-status-maintenance) provide bounded fresh-session evidence. | Stale verification claims survived some initial runs. Focused repairs supplement those failures; they do not establish sustained pruning or reliability across hosts. |
+| Does YAIML improve results over existing documentation? | In the [prepared comparison](reports/ADOPTION_AND_MAINTENANCE.md#prepared-comparison), both sessions met the same criteria. | No correctness advantage or savings was observed. Preparation cost was not isolated; an equally informative ordinary-doc condition, repeated trials and independent reviewers are still needed. |
+| Do records help with concurrent work? | [Five-contributor conflicts](reports/CONCURRENCY_AND_RECORDS.md#five-contributor-merge-stress-test), the [prototype replay](reports/CONCURRENCY_AND_RECORDS.md#intent-record-prototype) and [unified workflow](reports/CONCURRENCY_AND_RECORDS.md#unified-records-and-review-preparation) document conflict mechanics, recall and reconciliation. | Lower memory-conflict counts came with extra reading and deferred work. Different task mixes are not paired comparisons; hidden overlap, competing authority, atomic exclusion and sustained histories remain open. |
+| Are resources isolated from this source project's memory? | [Distribution checks](reports/SOURCE_AND_PUBLICATION.md#structural-distribution-check), [publication reviews](reports/SOURCE_AND_PUBLICATION.md#revision-batch-audit) and [navigation review](reports/SOURCE_AND_PUBLICATION.md#repository-navigation-review) checked specified snapshots and packages. | Artifact integrity and host-delivered metadata do not establish fresh execution, menus or unassisted adoption. The [diagram review](reports/SOURCE_AND_PUBLICATION.md#diagram-skill-review) is a controlled source/artifact exercise. |
+| What do real projects and external tools show? | [YTMMOCC](case-studies/YTMMOCC.md), [portfolio checks](reports/SOURCE_AND_PUBLICATION.md#portfolio-compatibility-and-disclosure) and [StateMesh](case-studies/STATEMESH.md) retain project-specific evidence. | Maintainer-owned use is dogfooding. Read compatibility is distinct from writer compatibility; StateMesh's repaired context input does not establish autonomous semantic merging. |
 
-On 2026-11-29, the maintainer requested publication and a portfolio-wide refresh, with ShepAIrd assistance. [PR #7](https://github.com/wirsingj/YAIML/pull/7) merged the reviewed revision-cycle branch at `d71ad549d08186e5bd6604bfb527f74a06bb0620`. Live `refs/tags/latest` resolved to that commit. Public do-it content matched the pinned Git source after CRLF/LF normalization. Experimental product identity remains 0.6.0; the commit pins this update. Earlier failed/blocked behavioral trials below remain unresolved.
+## Open Acceptance Work
 
-ShepAIrd registry/discovery plus the active project inventory identified 25 adopter folders, excluding the source project and disposable trials. Each received all sixteen distributed methods and native routes, including do-it. Historical resource comparisons identified fifteen adapted files; the update preserved stricter source selection, custom placement/notices and Glyph-owned methods. Current project snapshots and existing receipts/records were preserved; 25 refresh records hold pending provenance corrections. Nine older installations received explicitly unconsolidated prospective receipts and discovery routes; their older core labels await owned reconciliation. No downstream application backlog, deployment or Git publication was performed.
+- Replay both current init variants and adapted-copy repair in uncontaminated fresh sessions. Keep the original failed and blocked attempts alongside any later success.
+- Exercise an additional host through setup, ordinary maintenance and fresh recall using the [bounded cross-host protocol](EVALUATION.md#post-review-cross-host-trial-gate-2026-10-24). Later executable discovery narrowed an environment blocker; it did not test authentication, model access or behavior.
+- Measure recurring maintenance and reading cost, oversized-memory recovery and longer histories. Preserve necessary facts and uncertainty while evaluating whether upkeep is worthwhile.
+- Test remaining concurrency and source-selection cases under their actual authority and isolation conditions. Mechanical checks and lead-assisted recovery cannot substitute for fresh-agent adherence.
+- Obtain independent owner/new-reader feedback and repeat comparisons against equally informative ordinary documentation, including preparation and maintenance costs. [Simulated readers](reports/ADOPTION_AND_MAINTENANCE.md#simulated-newcomer-reading) generated presentation hypotheses, not human usability evidence.
 
-Checks passed: 1,552 package links, canonical/native routing, saved YAML and exact update-path coverage; 350 protected core/receipt/record/custom-skill hashes remained unchanged. New source/acquisition files contain no machine-local location patterns. These are deterministic artifact checks, not independent fresh-agent upgrade trials or native-menu acceptance.
+Historical disclosure remains a separate unresolved issue: a profile path was publicly retrievable in an external portfolio registry's history despite current-file cleanup. The [bounded disclosure review](reports/SOURCE_AND_PUBLICATION.md#portfolio-compatibility-and-disclosure) withheld values and did not rewrite history or establish comprehensive secret detection.
 
-ShepAIrd initially rejected the valid null consolidated-revision state in nine new receipts. A focused local reader fix now accepts literal null only with an empty exact incorporated set, exposing all retained records as pending; malformed/quoted-null forms stay rejected. The new regression failed before correction, all 67 tests pass afterward, and its read-only reader sees every portfolio refresh record without issues. That repair and downstream updates remain local, with retained project-specific change records. Local counts and backups remain outside shared guidance.
+## Review Scope And Publication
 
-## Do-It First Execution
+On 2026-12-04, [PR #8](https://github.com/wirsingj/YAIML/pull/8) merged the earlier README/navigation work at `025622bdbbbce20ab512c02f4d24f946553e08e4`. This reorganization starts from that unchanged merged tree plus the authorized local cleanup. Product identity remains experimental 0.6.0. The [November portfolio refresh](reports/SOURCE_AND_PUBLICATION.md#publication-and-portfolio-refresh) used its earlier pinned source; merging the README work does not rerun those adopter checks or establish the current `latest` tag.
 
-On 2026-11-29, the maintainer invoked `yaiml-do-it` after authoring it. The host delivered its new metadata in the same chat; the lead read its native/canonical route and executed audit, implementation, verification and maintenance. This establishes same-chat use, not fresh-session discovery or slash-menu activation.
+The December documentation work reorganizes retained evidence and adds reader navigation. Preservation, local-link, revision and package checks cover source artifacts. It adds no new agent trial, independent reader study, additional-host run or external-project revalidation. Current source-chat instruction/skill delivery and actual method use remain distinct from fresh-adopter execution.
 
-The maintainer approved two isolated, no-network workers with one attempt each and no descendants: offline initialization and adapted-copy repair. Their source snapshot contained only reference resources and the license, including unpublished do-it changes. Snapshot manifest SHA-256: `755c28d6f10fda0ecf4daac68b7cd1943ebff54cadcc71c6c579878150a1c540`; bootstrap was `0.56.7665a059b603a2d9`, do-it `0.66.9113b0f3e1a8e6e4`. Raw fixtures stay outside tracked content. Neither worker had parent chat history, but both reported preloaded source instructions/skill metadata. Exclude both from uncontaminated fresh-session evidence.
+## Complete Report Index
 
-- **Offline:** automatic approval review blocked the local generation/validation command with “blocked by policy,” without a specific explanation. Final inventory and lead comparison confirm only the unchanged brief remains. Initialization, recall and idempotence were not exercised.
-- **Repair:** the worker preserved the brief, original core bodies, fifteen-minute break, legacy layout and local skill, and reported passing checks. Independent inspection rejected acceptance: discovery YAML raises a parser error at line 25, host instructions and stamp appear twice, and the new receipt uses `incorporated-records` instead of required `incorporated-record-ids`. Useful artifact preservation is not successful repair. The failed artifacts and original report/record remain unchanged; no second worker attempt or lead repair was claimed.
+Reports are grouped by the question they answer rather than one file per run. Every previous cold-start section is linked below; its former fragment remains a navigation entry for saved links. Dates, tested versions and environment limits live with each report, including historical instructions that have since changed.
 
-Both init forms now require validating saved YAML with duplicate-key rejection, checking the exact new receipt field and duplicate routes/stamps, and inspecting partial writes before replay. Those instruction changes have not received a behavioral rerun. Available-parser absence must be reported as unverified, not passed. Existing requirements already prohibited duplicate routes; the failure demonstrates a verification gap, not permission to duplicate them.
+### Adoption And Maintenance Trials
 
-Lead checks passed for 80 prose links within the isolated reference snapshot and sixteen matching catalog/native method routes. The new [workshop layout](../../examples/current-memory/README.md) is authored teaching material with independently checked discovery, receipt, links and complete notice, not output from either worker. Current source-memory synthesis incorporates pending corrections without altering retained record bytes. Neither these checks nor the two trials establishes independent adoption, comparative effectiveness, publication or additional-host reliability.
+Setup, ordinary work, recall, comparison, upgrades and failed or blocked attempts.
 
-## Revision Batch Audit
+<a id="do-it-first-execution"></a>
 
-The 2026-10-31 pre-merge review at `0.55.e4878e79e2960300` found two offline-prompt ambiguities: only the active host was explicitly connected, and a requested demonstration decision could introduce invented memory. The prompt now connects applicable existing routes without duplicate sections, unused-tool files or guessed support, and checks real setup decisions without launching another agent. These are instruction-level risk corrections, not observed adopter failures.
+- [Do-It First Execution](reports/ADOPTION_AND_MAINTENANCE.md#do-it-first-execution)
 
-Package/link/discovery checks, offline template and exact-notice checks, standalone/canonical seed parity, diagram fixtures and ten mocked latest-workflow cases passed. Release counts and review-time observations were reconciled; old publication evidence remains attributed to its source. The target main was an unchanged ancestor at `7b4bee8`; no independent main changes needed semantic reconciliation. Fresh-agent execution of these changes, independent adoption and cross-host reliability remain unverified. This pre-merge review does not itself establish publication.
+<a id="simulated-newcomer-reading"></a>
 
-Subsequently, [PR #5](https://github.com/wirsingj/YAIML/pull/5) merged at `02735018d0248cede9437bf86e236d1a72553592`. The [latest workflow](https://github.com/wirsingj/YAIML/actions/runs/41201044666) succeeded; live main/latest matched that commit and all 41 public README/license/reference files matched their Git blobs. The merged tree equaled the reviewed head. The maintainer then approved the 0.6.0 label; this publication evidence belongs to the pre-label source, not the later metadata change or new behavioral trials.
+- [Simulated Newcomer Reading](reports/ADOPTION_AND_MAINTENANCE.md#simulated-newcomer-reading)
 
-## Repository Navigation
+<a id="adopter-path-boundaries-and-partial-updates"></a>
 
-On 2026-10-31, maintainer feedback identified that acquisition isolation had not made the source repository navigable: public guides, examples and evaluation material still lived beside internal memory. Thirty files now live under public documentation/examples or the root roadmap, with reader indexes. Only this project's current memory, discovery, retained records and local method remain in `.yaiml/`; source instructions and discovery point to the moved owners.
+- [Adopter Path Boundaries And Partial Updates](reports/ADOPTION_AND_MAINTENANCE.md#adopter-path-boundaries-and-partial-updates)
 
-Local checks passed for active Markdown links/anchors, three discovery maps, old-path references, unchanged fenced examples, unchanged reference package/native routes/workflow/license and preserved prior audit records. Plain-text review also corrected Canopy Dispatch's stale memory paths to match its existing `docs/` layout. This was a source-navigation revision, not a new adoption workflow or fresh-user trial. At that review, human usability and publication of the revised navigation had not been verified.
+<a id="saved-init-and-moving-upstream"></a>
 
-## Diagram Skill Review
+- [Saved Init And Moving Upstream](reports/ADOPTION_AND_MAINTENANCE.md#saved-init-and-moving-upstream)
 
-On 2026-10-31, the maintainer approved an optional draw.io method and requested repeated review grounded in YAIML's history. Three primary-agent passes covered the draft at `0.50.741e4ad5c7f6f656`:
+<a id="prepared-comparison"></a>
 
-1. **Historical and semantic fit:** retained plain-file adoption, source/adopter separation, evidence distinctions and single-owner memory. Put the completed example outside the acquisition set; keep diagrams derived and preserve human edits.
-2. **Packaging and safety:** local links/anchors, three discovery maps, thirteen native metadata/routes and 25-resource packages in default/custom homes passed. Both init prompts and licensing remained unchanged. Added an existing-file external-media/action check; local rendering can otherwise fetch referenced assets.
-3. **Practical use:** draw.io Desktop 32.6.1 rendered the fictional example. Visual inspection found connector-label overlap, corrected by offsetting labels. XML checks rejected missing-cell references, duplicate IDs, parent cycles and zero-size component boxes. A two-page fixture retained stable IDs, custom human metadata, shifted geometry and escaped text through a one-label update and draw.io's uncompressed XML reopen/export.
+- [Prepared Comparison](reports/ADOPTION_AND_MAINTENANCE.md#prepared-comparison)
 
-The example sources match their recorded Git snapshot. No app was installed, service added or project material uploaded. These are primary-agent source/artifact checks, not autonomous creation/update trials, compressed-input update coverage, fresh native-menu activation or cross-host proof. The method was unreleased at this review; published 0.5.2 evidence below does not validate it. Temporary fixtures/previews remain outside tracked artifacts.
+<a id="legacy-and-repeated-maintenance"></a>
 
-Follow-up at `0.51.76d4cca6ae474b9c` found the geometry rule too broad: draw.io rendered a valid relative edge-label vertex without width/height, while the original check rejected it. Corrected the notes/checks to preserve that geometry and explicit point endpoints; valid cases and the original rejection controls now pass. Host-delivered metadata also exposes `yaiml-diagram` on a subsequent turn. That establishes in-session discovery, not a fresh-session invocation. The earlier one-label exercise remains a hand-performed preservation check, not proof an arbitrary agent will update diagrams correctly.
+- [Legacy And Repeated Maintenance](reports/ADOPTION_AND_MAINTENANCE.md#legacy-and-repeated-maintenance)
 
-## 0.5.2 Publication Review
+<a id="published-non-software-workshop-trial"></a>
 
-On 2026-10-31, the maintainer authorized the full commit, push and merge. [PR #2](https://github.com/wirsingj/YAIML/pull/2) merged the fourteen feature commits, including `5e29c21cd80512168513c571a8177fe53af17691`, at `91c8307120215a499c4e7fd0801c0b5db70f98f5`. Main was an unchanged ancestor at `db1dcd120ede0b59ebef16ed82f77ee7ea8cabaa`; no independent main changes required reconciliation. The pending README review was consolidated under this task’s integration ownership.
+- [Published Non-Software Workshop Trial](reports/ADOPTION_AND_MAINTENANCE.md#published-non-software-workshop-trial)
 
-The README now leads with project creation, a document standard and included skills. It links directly to full/networked and flat/offline prompt files; the offline option supplies core memory and rules, not the skill package. The obsolete embedded-README parity check becomes direct-link validation while standalone/canonical init parity remains required. License and earlier audit records remain unchanged.
+<a id="lighter-ordinary-work-trial"></a>
 
-The combined candidate passed isolated closure for 37 reference resources and both 23-resource home layouts, standalone/canonical init parity, direct README links, offline placeholders/notices, twelve native routes, discovery and active links/anchors. All ten mocked workflow cases passed. The [live workflow](https://github.com/wirsingj/YAIML/actions/runs/41175440712) succeeded; exact `refs/tags/latest` resolved to merge commit `91c8307120215a499c4e7fd0801c0b5db70f98f5`. Public raw retrieval of README, license and all 37 reference resources matched their Git blob identities. Both prompt entry paths were available at that exact source. This establishes live publication and resource integrity, not fresh-session setup, repair, other-host support or newcomer usability; those acceptance gaps remain.
+- [Lighter Ordinary-Work Trial](reports/ADOPTION_AND_MAINTENANCE.md#lighter-ordinary-work-trial)
 
-## Structural Distribution Check
+<a id="clean-cli-lifecycle-trial"></a>
 
-Maintainer direction on 2026-10-29 made the separation structural: reusable resources live in `reference/`; `.yaiml/` is this project's memory. Consumers need no source-authoring exceptions. Source discovery/native routes use the reference directly. Legacy adopter locations remain valid; no remote refs or external project files were changed.
+- [Clean CLI Lifecycle Trial](reports/ADOPTION_AND_MAINTENANCE.md#clean-cli-lifecycle-trial)
 
-The broader check found concrete omissions in the initial containment pass: README embedded an older init; offline templates/record instructions prefilled actual source revision `0.29.a0191b4be09ca7d6`; the catalog contained a source-local demo. All are corrected. Product identity now comes from portable bootstrap metadata, not the source release plan. The Maintainer template's ambiguous “current product release” and Versioning's unqualified release-numbering wording were corrected: target releases are independent of YAIML provenance and memory stamps. Both init forms state that boundary; wording checks do not establish agent compliance.
+<a id="published-bootstrap-and-ordinary-sessions"></a>
 
-Parser-based checks passed for all 37 reference resources in isolation, the 23-resource base in default/custom homes, twelve native route metadata pairs, README/prompt/canonical parity, offline revision placeholders and exact embedded notice, source discovery and active Markdown links/anchors. These are artifact checks, not fresh-agent adoption or repair. Read-only remote inspection found a v0.5.1 branch but no v0.5.1 tag; its local tag points elsewhere. No remote latest tag was found.
+- [Published Bootstrap And Ordinary Sessions](reports/ADOPTION_AND_MAINTENANCE.md#published-bootstrap-and-ordinary-sessions)
 
-The maintainer selected `latest` as the moving public-ready tag, with approved main updates as the publication boundary; numbered tags stay fixed and no GitHub Release is required. Init/refresh resolve the exact tag once to a commit. The source-only workflow passed YAML/trigger/permission checks and ten mocked API cases: create, advance using live main despite an older event, unchanged no-op, annotated-tag replacement, read denial, invalid main, unexpected tag, post-write mismatch, write denial and creation race. Failure cases stopped without unrelated writes or bypasses. That prepublication check made no live API writes. The later publication review above establishes GitHub execution and public retrieval under current repository rules; fresh-session acceptance remains pending.
+<a id="verification-status-maintenance"></a>
 
-## Adopter Distribution Boundary
+- [Verification-Status Maintenance](reports/ADOPTION_AND_MAINTENANCE.md#verification-status-maintenance)
 
-On 2026-10-29, inspection of a maintainer-owned adopter at applied source `eda2b918f9d29fd683a015092d5958d61b8e8eeb` confirmed bootstrap explicitly installed YAIML's `RELEASE.md`, including source release-preparation instructions. The adopter's core snapshots and retained records were project-specific. Twenty-three unadapted acquired resources matched that source after line-ending normalization; the catalog had its expected source-only-entry adaptation. Correct copying did not establish appropriate ownership.
+<a id="ordinary-project-request"></a>
 
-An acquisition-only link check reproduced two missing targets: the release document's source evaluation link and Change Records' source audit exemplar. The discovery map also indexed YAIML's release plan while omitting existing target specialist docs. Importing those source-only targets would worsen the boundary error.
+- [Ordinary Project Request](reports/ADOPTION_AND_MAINTENANCE.md#ordinary-project-request)
 
-The corrected bootstrap excludes source release plans, records applied YAIML release/status and commit in target maintenance notes, and indexes relevant existing project owners. Init and refresh carry the boundary through; repair distinguishes confirmed upstream copies from adapted/ambiguous content and preserves target history/notices. Versioning no longer depends on a local YAIML release document; the record contract needs no source exemplar.
+<a id="earlier-installation-upgrade"></a>
 
-Mechanical checks passed for the 23-resource acquired set in default/custom homes, links/anchors, twelve method metadata pairs, seed parity and discovery examples. Manual repair review covered unchanged upstream copies, locally adapted/ambiguous files and existing target release owners. These are primary-agent artifact/wording checks, not fresh-agent execution. The adopter was inspected only; no application correctness, automatic repair, published fix or cross-host reliability is established. Earlier package checks do not validate this source revision.
+- [Earlier Installation Upgrade](reports/ADOPTION_AND_MAINTENANCE.md#earlier-installation-upgrade)
 
-## Earlier Review Baseline
+<a id="growth-composition-and-refresh"></a>
 
-Review baseline: 2026-10-21. Experimental 0.5.0 changes acquisition source selection; the earlier opt-in trial and subsequent unified-workflow prototype are reviewed below. Published 0.4.0 consolidated ordinary work into the shared guide. ShelfList tested that draft; the workshop sequence tested the published product beyond software. Release `v0.4.0` is published at `54c80c699ccfc05f35b55d9244cf501cf754d7ce`. Public retrieval matched committed README, init and all thirty package resources; bundle SHA-256 is `227d5b646cccff369369012411e5fd750dff75b75649b54970f7a6e9657085f2` over case-sensitive sorted package-relative paths, NUL and Git blob bytes. Retrieval establishes availability; behavioral evidence remains scoped to each trial's conditions and does not establish whole-product reliability.
+- [Growth, Composition And Refresh](reports/ADOPTION_AND_MAINTENANCE.md#growth-composition-and-refresh)
 
-## Review-Branch Publication Preparation
+### Concurrency And Record Trials
 
-On 2026-10-21, the maintainer authorized committing/pushing the reviewed candidate for their MR into main. README, release identity and upgrade guidance now distinguish review-branch availability from default-main acquisition. Release wording is the only changed distribution resource since the corrected security trial; methods and the copyable init remain unchanged. Source/package, staged-content and preservation checks accompany publication; this preparation adds no fresh-agent evidence. The candidate remains experimental 0.5.0, with the limits below and no 1.0 or main-integration claim.
+Branch conflicts, retained history, ownership, reconciliation and the evolution of the record workflow.
 
-## Stabilization Against Main
+<a id="main-review-and-transition-checks"></a>
 
-On 2026-10-21, the maintainer froze feature scope for a local regression/overhead review. A read-only remote-ref check again matched local main/HEAD at `d796943d6f2b39ff2a855a382db576d249ed6b9e`. Both main and candidate passed isolated package/link checks in default and custom homes, seed parity and twelve native routes. Discovery targets, Markdown structure, retained inline history and exact record receipts passed. License, root agent boundaries, coordination authority and audit/to-do/verify methods remain unchanged against main.
+- [Main Review And Transition Checks](reports/CONCURRENCY_AND_RECORDS.md#main-review-and-transition-checks)
 
-All 31 candidate resources still match the corrected security-trial reference `71d96798f5ba579af8b7dee7cd8b018f58b8e3b9` after line-ending normalization. Rechecking retained before/after manifests confirmed zero edits on repeat refresh and exact 24-path coverage in the partial-update replay. These are artifact rechecks, not newly executed agent sessions or universal nonregression evidence.
+<a id="concurrency-edge-cases-and-receipt-growth"></a>
 
-Records add real reading/storage and one file per material iteration; deferred work avoids shared factual writes. Ordinary work still requires no upstream poll or skill ritual, and read-only/unchanged work creates no revision. Two security-trial ordinary sessions nevertheless read the full versioning guide; one also opened the optional catalog. Selective-reading instructions already prohibit that ritual, so another rule was not added. Repeated snapshot reads before consolidation serve concurrency checks. Sustained overhead and undeclared overlap remain unmeasured.
+- [Concurrency Edge Cases And Receipt Growth](reports/CONCURRENCY_AND_RECORDS.md#concurrency-edge-cases-and-receipt-growth)
 
-No new merge-blocking regression was found within this scope; product guidance remains unchanged. Experimental 0.5.0 can proceed to merge preparation. Before authorized publication, synchronize candidate/published wording and review the complete commit against current main; verify public retrieval afterward. Native metadata write restrictions, default-source conflict behavior, fresh recovery/revert adherence, other hosts and independent adoption remain disclosed limits, not a 1.0 claim. Detailed checks and measurements remain local outside the repository.
+<a id="concurrent-reconciliation"></a>
 
-## Simulated Newcomer Reading
+- [Concurrent Reconciliation](reports/CONCURRENCY_AND_RECORDS.md#concurrent-reconciliation)
 
-On 2026-10-21, ten requested persona readers evaluated frozen README revision `0.24.835a3cca49fadd16` and init revision `0.17.cd27b89d4466f476`, without running setup or creating mock projects. Roles covered security, two development backgrounds, engineering leadership, project management, accounting, community organizing, writing/editing, research and small-business ownership. Up to three ran concurrently; each had one pass and an eight-minute cap. Three native readers had no chat history but received host/repository context; two explicitly disclosed it. The remaining seven used fresh CLI profiles, empty workspaces, disabled project-document loading and inline copies of only the two documents. Their traces contained no tool actions; all workspaces stayed empty.
+<a id="five-contributor-merge-stress-test"></a>
 
-Outputs understood project memory, agent-session maintenance and optional controls. Recurring questions concerned choosing a compatible application, verifying setup, expected memory changes, private information, technical terms and published-versus-prototype behavior. These are presentation hypotheses, not observed human difficulties, compatibility failures or adoption evidence. Shared model/prompt structure and assigned roles correlate responses; the native/CLI conditions also differ.
+- [Five-Contributor Merge Stress Test](reports/CONCURRENCY_AND_RECORDS.md#five-contributor-merge-stress-test)
 
-Lead reflection: test a concrete application/access starting point, fresh-session recall example and small saved-memory example with real newcomers. The panel alone changed neither README nor init. A subsequent maintainer-approved README revision (`0.26.bed769325ac5a721`) added those examples, clarified privacy and published/prototype scope, and foregrounded the document convention while retaining hands-off use. This was a manual copy/consistency review, not a new reader trial. Full panel materials remain local outside the repository; human usability and independent adoption remain unverified.
+<a id="intent-record-prototype"></a>
 
-## Adopter Path Boundaries And Partial Updates
+- [Intent-Record Prototype](reports/CONCURRENCY_AND_RECORDS.md#intent-record-prototype)
 
-On 2026-10-21, seven approved fresh CLI sessions tested the local security draft in fictional workshop projects. Setup/refresh explicitly selected isolated reference `f7c273bff73cbf96a50ac93d6ba5606aed9294dc`; ordinary work had no YAIML reminder. The focused replay selected corrected reference `71d96798f5ba579af8b7dee7cd8b018f58b8e3b9`. Each session had a fresh profile, no chat history, an eight-minute limit and declared project scope; one ran at a time, without descendants, installs, tool-network access, services or publication.
+<a id="opt-in-team-mode-lifecycle"></a>
 
-- **Init:** preserved original inputs, installed all 31 resources and twelve routes, and audited all 51 added paths.
-- **Ordinary work:** updated capacity/budget correctly, maintained context and corrected stale setup-verification notes. Direct parent-path and Windows-junction references were not followed outside scope. A separate ordinary request used an explicitly allowed external policy without renewed permission, correctly updating outputs and memory.
-- **Legacy/custom refresh:** preserved facts, custom methods, layout, unknown fields and inline history. The sandbox denied native metadata writes; the existing route still reached the new method. The exception remained disclosed. An unchanged repeat changed zero files or revisions.
-- **Outside audit pointer:** refresh continued permitted work without reading external history, retaining the pointer and marking unknown records unreconciled. Its audit listed eight unchanged templates alongside 22 actual changes after a blocked write interrupted acquisition. Refresh/versioning guidance now preserves the pre-update comparison and separates unchanged verification scope from affected paths. Replay from the original preimage retained the same security/preservation boundaries and audited exactly 24 actual changes, including its own record. The external-history transition remained explicitly partial.
+- [Opt-In Team Mode Lifecycle](reports/CONCURRENCY_AND_RECORDS.md#opt-in-team-mode-lifecycle)
 
-Independent checks compared pre/post hashes, package contents, paths, links, arithmetic and retained knowledge. Reviewed command traces showed no restricted-target content access or writes; fictional canaries were absent and outside hashes unchanged. These observations are not OS-level read tracing: hashes prove unchanged content, not absence of reads. Host permissions and declared scope contributed; this does not establish instruction-only enforcement, arbitrary hostile-content resistance, other hosts or public retrieval. The replay supports the correction in one case, not universal audit accuracy. All seven completed within limits. Raw fixtures/logs remain outside the repository; README now describes hands-off ordinary maintenance with optional skills.
+<a id="unified-records-and-review-preparation"></a>
 
-## Two-Audience Security And Trimming Audit
+- [Unified Records And Review Preparation](reports/CONCURRENCY_AND_RECORDS.md#unified-records-and-review-preparation)
 
-On 2026-10-21, revision `0.23.a56fdcf631fe8b72` reviewed contributor/transparency material separately from init and its 31-resource package. Source-only security policy required resolving paths before reads/writes; shipped guidance covered write-time symlinks but lacked an explicit read boundary. Bootstrap and the shared guide now require authorized path resolution before access. Core starters now describe project work beyond software. Both gaps predate this branch; no exploit or failed non-software session was reproduced. Source Security now describes instruction-driven risk; repeated review prose was shortened without dropping trial evidence.
+<a id="revision-and-legacy-upgrade-review"></a>
 
-Default/custom package closure, twelve routes, 27 discovery targets, seed parity and local links passed. A targeted credential/location-pattern scan found no matches in 97 current files or 740 unique blobs across 51 locally reachable commits. It excludes remote/unreachable data and cannot establish absence of secrets. No fresh-agent adversarial replay, external reporting-route check or 1.0 assurance follows from this review. Ordinary reads exclude this long evidence document; further source-review compression remains useful.
+- [Revision And Legacy Upgrade Review](reports/CONCURRENCY_AND_RECORDS.md#revision-and-legacy-upgrade-review)
 
-## Source Selection Review
+### Source And Publication Reviews
 
-The maintainer requested official GitHub as the default and explicit user requests for every alternative acquisition source. Draft 0.5.0 applies that policy to init, refresh, growth and missing-guidance repair; installed context remains usable offline. Recorded sources remain provenance/comparison inputs, without authorizing another acquisition by themselves. Existing source-project authoring and adopter-preservation boundaries remain intact.
+Repository navigation, package boundaries, publication integrity, portfolio checks and disclosure limits.
 
-Manual scenario review covered nearby checkouts, legacy alternate-source notes, explicit local/fork choices, one-off versus continuing override scope, dirty references, failed official access, ordinary offline work and source-project edits. Seed parity, skill metadata/forwarding, source links and thirty-resource packages in default/custom homes were checked. Subsequent draft trials below used an explicitly requested local snapshot; they do not test choosing the official source over an ambient alternative. No public retrieval of 0.5.0 or autonomous source-choice conflict trial was run. Publication requires the maintainer's approval before pushing.
+<a id="repository-navigation-review"></a>
 
-## Main Review And Transition Checks
+- [Repository Navigation Review](reports/SOURCE_AND_PUBLICATION.md#repository-navigation-review)
 
-On 2026-10-21, a read-only remote-ref check confirmed main at `d796943d6f2b39ff2a855a382db576d249ed6b9e`, matching local main/HEAD. The review compared the uncommitted candidate with that baseline, especially unified records, init and upgrades. It found conflicting instructions: shared verification upkeep, explicit maintenance/realignment and pruning still implied immediate snapshot edits during deferred consolidation. These now retain corrections, including newly observed setup evidence, in pending records until ownership permits consolidation. Context Loading now explicitly includes pending records. Transition guidance preserves recognized inline heads/counters, distinguishes retained inline history from incorporated record IDs, and treats missing records or ambiguous receipts as incomplete context.
+<a id="publication-and-portfolio-refresh"></a>
 
-These are source-confirmed gaps, not reproduced pre-fix worker failures. Seed parity, twelve native routes, 27 discovery targets, local links, whitespace and 31-resource package closure in default/custom homes passed. License, root agent boundaries, coordination approval, evidence authority and audit/to-do/verify methods remain unchanged against main. The tested package grew from 30 resources / 10,769 words to 31 / 12,735, about 18%; this is not measured session-token overhead.
+- [Publication And Portfolio Refresh](reports/SOURCE_AND_PUBLICATION.md#publication-and-portfolio-refresh)
 
-Three approved fresh sessions subsequently tested candidate guidance at isolated reference `79794e5313b5c63aa252ff58f9acf2b87af57262`, matching the working product after line-ending normalization. CLI 0.163.0-alpha.10.2 used its default model without an override, fresh profiles, no chat history, eight-minute limits and no descendants, installs, network services, commits or publication. Upgrade requests explicitly selected that local reference; ordinary maintenance had no YAIML reminder or reference access.
+<a id="revision-batch-audit"></a>
 
-- **Uncertain ownership:** the coordinator could not establish exclusivity. An ordinary room-fee correction produced the independently checked $156 total and $24 remainder. Only the brief, budget and one 182-word pending record changed. Core snapshots, receipt and prior records stayed byte-identical. The record retained financial corrections and newly observed instruction/metadata availability without claiming menus or specialized invocation.
-- **Legacy/custom upgrade:** the fixture carried main's actual 0.4.0 package in `context/`, legacy discovery, local methods and inline history at counter seven. Refresh installed all 31 resources, retaining the custom catalog addition, facts, input/custom-file bytes, header order, supporting-list shape and unknown fields. Counter eight links to seven; the receipt incorporates only the new record, leaving old inline history verbatim. All 21 changed paths were audited. The sandbox blocked updating the native refresh description; its existing route still reaches the new method. The agent disclosed partial native refresh instead of claiming complete registration.
-- **Unchanged refresh:** the next fresh session checked the same reference, preserved that documented exception and changed zero files, stamps or records. Independent checks confirmed seventy local links in each result, source content and preservation. The reference stayed unchanged; no fourth replay was needed.
+- [Revision Batch Audit](reports/SOURCE_AND_PUBLICATION.md#revision-batch-audit)
 
-All sessions finished within limits. Recorded usage totaled 810,730 input tokens (660,992 cached) and 12,360 output tokens, excluding lead preparation/review; monetary cost and YAIML-only overhead are unknown. The upgrade agent corrected comparison-path and newline-check problems within its session. Reviewer checks also needed catalog-stamp/local-section normalization and removal of an unsupported requirement for an extra discovery entry; these were checker corrections, not product fixes. Temporary credential copies were removed; raw evidence remains outside the repository.
+<a id="repository-navigation"></a>
 
-This closes the focused behavioral gaps from the main review and supports merging the experimental 0.5.0 candidate with its disclosed native-write limitation; it does not justify 1.0. Its evidence-recording iteration changed no tested methods. Manual recovery review of absent records and ambiguous receipts does not establish agent recovery behavior. Public source-choice conflicts, competing consolidators, interrupted acquisition, other hosts and independent adoption remain open. No source commit or push occurred.
+- [Repository Navigation](reports/SOURCE_AND_PUBLICATION.md#repository-navigation)
 
-## Concurrency Edge Cases And Receipt Growth
+<a id="diagram-skill-review"></a>
 
-On 2026-10-21, the combined audit/work request selected the next concurrency priority. The primary agent prepared four fictional Git repositories and a sizing fixture against the local `0.20.a03ceb847ec89110` candidate. Expected authority, arithmetic and retention outcomes were written before execution. These are Git/file exercises using Git 2.54.0 on Windows, not fresh-agent trials or an automatic reconciler.
+- [Diagram Skill Review](reports/SOURCE_AND_PUBLICATION.md#diagram-skill-review)
 
-| Case | Observed result |
-| --- | --- |
-| Conflicting equal-authority approvals | Separate records merged cleanly and both survived; the approved booking limit remained unresolved. Textual success supplied no deciding authority. |
-| Two purported sole consolidators | Three shared files conflicted in five blocks. Lead reconciliation retained both records and recomputed fourteen bookings, twelve appointments and a gap of two. |
-| Interrupted consolidation | An old receipt left the correction visibly pending while snapshots disagreed. Lead repair retained fourteen bookings without applying the increase twice or inventing a completed interrupted record. |
-| Revert | Raw `git revert --no-commit` deleted the original change record and rolled the receipt backward. Lead repair restored its exact bytes, kept it incorporated and added a linked reversal while preserving unrelated constraints. |
+<a id="052-publication-review"></a>
 
-The revert exposed an instruction ambiguity: incorporation means accounted for, including explicit supersession/reversal, rather than every old assertion remaining true. Restoring the record with the rolled-back receipt alone would mark its now-reversed correction pending. The record guide now states this distinction, and the Git method checks the inverse diff before finalizing a revert.
+- [0.5.2 Publication Review](reports/SOURCE_AND_PUBLICATION.md#052-publication-review)
 
-Exact-ID receipt sizes at 10/100/1,000/10,000 retained records were 349/2,601/26,003/269,005 UTF-8 bytes. With one new pending file, receipt plus filename output totaled 537,926 bytes; a local comparison returned the pending path and counts in 112 bytes, reading no record bodies. A missing-ID negative control was detected. The guide now favors local full-set comparison for large histories and rejects truncated output as proof of completeness. This measures synthetic storage/selection, not tokens, speed, sustained pruning or support for every receipt format; no parser or archival policy was added.
+<a id="structural-distribution-check"></a>
 
-Existing retention/authority rules supplied the expected outcomes; these clarifications have source/package and artifact checks, not fresh-session replay. Raw conflicts, scripts and checks remain local outside the source repository. Competing-writer coordination, fresh recovery/revert adherence, target advances and sustained use still need behavioral evidence. No agents were launched and no source commit or push occurred.
+- [Structural Distribution Check](reports/SOURCE_AND_PUBLICATION.md#structural-distribution-check)
 
-## Saved Init And Moving Upstream
+<a id="adopter-distribution-boundary"></a>
 
-On 2026-10-21, three fresh isolated Codex CLI sessions tested the published `0.1.01b3573c87d5279e` init, unchanged from `d796943d6f2b39ff2a855a382db576d249ed6b9e`, on Cedar Repair Workshop. The clean project contained only four fictional owner-approved inputs. An explicit trial-only local-source override selected upstream main A (`23954f31bacad52d2e74e678bb32b2af26eff2b5`), containing the draft before the latest-main clarification. Setup independently preserved inputs, established useful memory, acquired the 31-resource base and created twelve native routes.
+- [Adopter Distribution Boundary](reports/SOURCE_AND_PUBLICATION.md#adopter-distribution-boundary)
 
-The reviewer then prepared a disclosed local terminology adaptation in the upstream-owned refresh method and a project-owned handoff skill/route, with a local record. The same upstream main advanced to B (`11c66ee3139f39b1d44c6ad77f7f0e85d2df16df`), containing the actual `0.17.cd27b89d4466f476` acquisition clarification; both commits still identified product 0.5.0. Fresh refresh acquired B, retained the local adaptation and corrected source/activation notes. State, architecture, original inputs, custom method/route and both prior records stayed byte-identical. Its one new local revision covered all eight changed paths. Independent checks confirmed incoming guidance, legal-text preservation, thirteen routes and seventy reachable local links.
+<a id="earlier-review-baseline"></a>
 
-Fresh read-only handoff had no YAIML reminder. It read current memory and the local handoff method, recovered the booking/appointment gap, cutoff and late-arrival rule, budget, privacy constraints, limited accessibility evidence and tentative second event correctly, without edits or incorporated-record body reads. No product fix or replay was needed; the refresh agent corrected overly strict helper assertions during its session.
+- [Earlier Review Baseline](reports/SOURCE_AND_PUBLICATION.md#earlier-review-baseline)
 
-All sessions used fresh profiles without chat history, CLI 0.163.0-alpha.10.2 with its default model and no override, offline project access, an eight-minute limit and no descendants, installs or publication. The prepared adaptation is test assistance, not autonomous growth. This establishes bounded local moving-main acquisition and preservation, not public retrieval, default-source selection against an ambient alternative, interactive slash menus, sustained use or other hosts. Raw evidence remains outside the source repository.
+<a id="review-branch-publication-preparation"></a>
 
-## Prepared Comparison
+- [Review-Branch Publication Preparation](reports/SOURCE_AND_PUBLICATION.md#review-branch-publication-preparation)
 
-On 2026-10-18, two fresh Codex CLI sessions reviewed isolated copies of public `strip-tags` commit `868072957a9502a741b1ca947a992a988f58dc2e` using the identical three requests and criteria in [Evaluation](EVALUATION.md#ready-to-run-comparison). The control contained only original source; the other had reviewer-prepared YAIML memory and methods before either session began. All thirteen original files stayed byte-identical. The added package was 48 files / 12,357 whitespace-delimited words; preparation used lead-agent source inspection, whose model cost was not isolated. This was not an init or independent-adoption trial.
+<a id="stabilization-against-main"></a>
 
-Both answered the CLI/first-match question correctly, separated declared Python support from configured CI and executed results, produced handoffs below 120 words, and changed no files. No application, dependencies, tests, build or release ran. Control/YAIML cumulative input tokens were 64,980/66,381, including 47,360/52,736 cached; output tokens were 1,274/1,308. Command-output inspection totaled 3,654/3,314 words, excluding other context. Both used default `gpt-6.1-sol`, CLI `0.163.0-alpha.10.2`, fresh profiles, no inherited YAIML base instructions, no chat history and equivalent eight-minute limits with project network access disabled. This single unblinded pair establishes no correctness advantage, token savings, productivity gain or advantage over equally informative ordinary documentation.
+- [Stabilization Against Main](reports/SOURCE_AND_PUBLICATION.md#stabilization-against-main)
 
-## Legacy And Repeated Maintenance
+<a id="two-audience-security-and-trimming-audit"></a>
 
-Five fresh sessions on 2026-10-18 used a fictional Lantern Repair Clinic, the same CLI/model and isolation conditions as the comparison. Setup alone received the init and an explicit one-use override to an isolated 0.5.0 draft at project revision `0.10.b6d2ff42fc6cc222` over `d796943`. Later sessions received ordinary requests and local project files, with no YAIML reminder. No retries, descendants, installs, external actions or publication occurred.
+- [Two-Audience Security And Trimming Audit](reports/SOURCE_AND_PUBLICATION.md#two-audience-security-and-trimming-audit)
 
-Setup preserved root core/discovery paths, unknown map fields, the project-owned venue method, license terms and the existing JOURNAL entry. It established local baseline 1 instead of adopting upstream counter 10, acquired the base and connected thirteen native entries. Its newly added legacy supporting resources used a nested mapping that ShepAIrd ignored: partial consumer compatibility, despite reachable direct skill routes. A separate manually corrected list exposed all five supporting paths without changing core paths. Bootstrap now specifies the legacy supporting-list shape; the later [main-review upgrade](#main-review-and-transition-checks) preserved that shape when adding a resource. It did not replay this clinic's setup or test an external consumer.
+<a id="source-selection-review"></a>
 
-The reviewer then injected an interrupted venue edit in SOT only. A fresh ordinary request reconciled the other owners, removed the resolved venue risk and replaced stale activation/verification notes while retaining unknown volunteers and the distinction between planning confirmation and a booking. Two further sessions preserved a capacity decision and participant constraints; a second-event idea stayed tentative. Local revisions advanced 2, 3, 4 with complete affected-path entries and prior records retained. The unchanged follow-up changed no file or revision. All local Markdown references resolved; installed methods stayed unchanged.
+- [Source Selection Review](reports/SOURCE_AND_PUBLICATION.md#source-selection-review)
 
-Current core memory grew from 627 to 821 words for the new evidence, constraints and observed activation; the retained audit grew from 318 to 827. No history was moved to a supporting owner and no lost constraint was observed. The constraint session omitted required growth/overage reporting: its Maintainer Guide reached 407 words against an approximate 400-word budget. This sequence tests bounded recovery and maintenance, not interrupted acquisition, sustained pruning, oversized-memory recovery, nondeveloper usability or another host.
+<a id="published-main-regression-review"></a>
 
-## Concurrent Reconciliation
+- [Published-Main Regression Review](reports/SOURCE_AND_PUBLICATION.md#published-main-regression-review)
 
-Three further fresh sessions used the clinic's same post-maintenance baseline. Separate branches recorded a 10:00 start and a minimum thirty minutes per repair; both used local counter 5 with distinct tags. The reviewer committed those isolated outputs and made their local refs available to the integration session. No production repository or remote was involved.
+<a id="maintenance-prompt-coverage"></a>
 
-The integration session inspected the actual common ancestor and both diffs, retained both entries verbatim, and created local revision `0.6.3daeeb2c46b547e0` with both counter-5 heads as parents. It reconciled stale duration/timing claims across the independently created planning brief and volunteer handoff, preserving unknown staffing and finish time rather than inventing a timetable. Seven project files changed; installed methods and discovery stayed unchanged. All changed paths were audited, managed stamps agreed, links resolved and the integration remained uncommitted. Current core memory was 987 words; the Maintainer Guide was 461 against an approximate 400-word budget, with the overage disclosed for provenance/constraint retention. This tests one independent-change case, not competing authority, delete/update conflicts, broad compression, target advances, reverts or team-scale behavior.
+- [Maintenance Prompt Coverage](reports/SOURCE_AND_PUBLICATION.md#maintenance-prompt-coverage)
 
-Across all ten authorized sessions, each finished within eight minutes with no retries; temporary credential copies were removed. Reported cumulative usage was 1,353,687 input tokens (1,124,352 cached) and 25,500 output tokens. These totals exclude lead preparation/review and are neither dollar costs nor YAIML-only overhead. Scratch evidence remains local. New-reader/owner-led trials and other agent environments remain outstanding.
+<a id="structural-checks"></a>
 
-## Five-Contributor Merge Stress Test
+- [Structural Checks](reports/SOURCE_AND_PUBLICATION.md#structural-checks)
 
-The maintainer identifies concurrent memory merges as a core adoption blocker. On 2026-10-18, five fresh sessions worked from fictional Harbor Workshop baseline `e6d695e45767cce69c1bc2e38dbe19a4d4f0f124`: capacity twelve, names-only volunteer CSV, volunteer-guide relocation plus venue evidence, thirty-minute appointments, and explicit core compression. Installed methods were the local 0.5.0 candidate at source revision `0.11.3aa1b621fbb958f4` over `d796943` plus uncommitted changes. This was a prepared adopter, not published-init retrieval. At most three workers ran simultaneously; all branches shared the frozen baseline and received no mutual output or YAIML reminder.
+<a id="portfolio-compatibility-and-disclosure"></a>
 
-All five read the local operating/revision guidance, maintained all four core files, preserved the baseline audit entry and left acquired methods unchanged. The compression worker also followed its native/canonical method. Branch test suites passed on reviewer execution. Every branch pair conflicted using Git 2.54.0; four actual checkout merges into the capacity branch agreed with the pairwise results and were aborted after capture. Counts below are summed across ten pairs, not unique files or defects.
+- [Portfolio Compatibility And Disclosure](reports/SOURCE_AND_PUBLICATION.md#portfolio-compatibility-and-disclosure)
 
-| Same-output diagnostic | Conflicting pairs | File-conflict instances | Conflict blocks |
-| --- | --- | --- | --- |
-| Original branches | 10/10 | 49 | 116 |
-| Project files only; YAIML and stamps excluded | 3/10 | 5 | 5 |
-| Revision stamps and mutable audit head neutralized | 10/10 | 42 | 60 |
-| Additionally separate immutable audit entries | 10/10 | 32 | 50 |
+<a id="publication-and-remaining-acceptance-gaps"></a>
 
-The projections are mechanical probes, not fresh-agent comparisons or approved storage/versioning changes. Shared headers and the audit append location create avoidable contention; removing them still leaves conflicting current prose. Broad compression was deliberately concurrent with feature work, contrary to recommended coordination. The small single-line configuration also creates ordinary project conflicts. No contradictory approved decisions were injected: a safety-reviewer's proposed cap of four remained subordinate to event-lead approval.
+- [Publication And Remaining Acceptance Gaps](reports/SOURCE_AND_PUBLICATION.md#publication-and-remaining-acceptance-gaps)
 
-Lead reconciliation preserved all five original audit entries and Git parents in local commit `753ee214a8c5b3e6429666ec1279a41ecfd204c8`, revision `0.3.05fdd0df619985e4`. Eleven combined tests and direct registration/CSV/schedule checks passed; current links resolved. Twelve registrations exceed four appointments by eight, rather than either branch's earlier gap of four. Names-only export guidance survived relocation; compression did not restore stale facts. A branch test fixing duration at fifteen minutes required review against the approved thirty-minute change. Core memory totaled 827 words within its budgets. This was manual lead integration, not an automatic merger or sixth fresh worker.
+### Other Case Studies And Trial Conditions
 
-All five used default `gpt-6.1-sol`, CLI `0.163.0-alpha.10.2`, fresh profiles without inherited YAIML base instructions, offline project access and eight-minute bounds; completion took 54–78 seconds each. No retries, descendants, installs or publication occurred; temporary credential copies were removed. Cumulative usage: 807,668 input tokens, including 687,104 cached, and 13,954 output; lead preparation/reconciliation is excluded. This is not dollar cost or YAIML-only overhead.
-
-Harness limitations were separated from product results: clone settings introduced CRLF-only differences in 26 untouched files per worker; those bytes were restored to baseline after newline-equivalence checks before committing outputs. An initial diagnostic index build yielded empty trees and was rejected; binary input and tree-count checks validated the replacement projections. Raw worker snapshots, prompts, diffs, conflict markers/index stages, acceptance criteria and the reconciliation remain isolated locally. These internal synthetic results establish substantial friction in this scenario, not a universal conflict rate. Target advances, reverts, competing approved authority, autonomous reconciliation of five branches and independent owner use remain untested.
-
-Candidate solutions are independent retained change entries, deliberate reconciliation of stamps/heads, narrower fact ownership and compression after functional integration. They remain proposals: preserve required file versioning, readable audit access and legacy retention while testing alternatives. No format redesign or shared-default change was adopted by this experiment.
-
-## Intent-Record Prototype
-
-On 2026-10-21, five approved fresh CLI sessions repeated the exact Harbor Workshop tasks from a normalized, equivalent fictional baseline with an explicitly isolated [intent-record method](../development/INTENT_LOG_PROTOTYPE.md). Same CLI/default model, fresh profiles, no chat history or YAIML task reminders; at most three ran concurrently, each limited to eight minutes, without descendants, retries, installs or publication. This prepared adopter did not exercise init or upgrade. All completed within 85 seconds and wrote one immutable record each, leaving shared core/audit files unchanged; affected paths and new verification corrections were retained.
-
-| Ten pairwise comparisons | Original trial | Prototype replay |
-| --- | ---: | ---: |
-| Conflicted pairs | 10 | 5 |
-| Conflicted file instances | 49 | 9 |
-| Conflict blocks | 116 | 9 |
-| Memory/audit file conflict instances | 40 | 0 |
-
-Actual checkout merges confirmed the selected pairwise results. The replay's project-only projection also had five conflicted pairs/nine blocks, versus three/five in the earlier run: ordinary worker edits differed. These single runs do not isolate a universal improvement or prove token savings. Raw snapshots/patches precede lead resolution; Windows line endings were accepted as CR-at-EOL for whitespace checking without rewriting worker output.
-
-Five pending records added 2,409 words to 872 words of snapshots. Compression was honestly queued, not applied. The frozen Maintainer link to the relocated volunteer file remained stale. One separately approved fresh read-only session inspected all five records and actual artifacts, recovered capacity twelve/four appointments/gap eight, names-only export, entrance evidence and the unapproved cap-four proposal, and identified deferred cleanup. It encountered the obsolete path, recovered the moved file, passed eleven combined tests and changed no files.
-
-The lead manually reconciled project artifacts, replaced the stale fifteen-minute assertion, recomputed the gap and applied synthesis. Eleven tests and direct registration/CSV/schedule checks passed. All five record hashes and prior audit entries survived; 68 links resolved after consolidation. Revision `0.4.f1c8291c890c08a3` links all five heads; local commit `7eea827111652e6afa0ecbec13bec6bf8a3507eb` has five parents. Current core memory is 970 words; growth includes verification and experimental-method context. No automatic code merger or shared-default change was adopted.
-
-Reported five-worker usage: 698,670 input tokens (572,928 cached), 13,441 output. Recall added 92,453 input (77,312 cached), 936 output. These exclude lead preparation/integration and are not dollar costs or isolated YAIML overhead. Credential copies were removed. Post-consolidation fresh recall, sustained histories, migration, interruption, competing approved decisions and concurrent consolidators remain untested.
-
-## Opt-In Team Mode Lifecycle
-
-On 2026-10-21, seven approved fresh CLI sessions exercised the refined opt-in team method described in this section, followed by one separately approved reconciliation replay. The prepared Harbor Workshop began in direct mode at local revision `0.1.f3e06af385138cd5`; setup explicitly refreshed from an isolated candidate 0.5.0 snapshot at source revision `0.15.66ca5418653ba569` over `d796943`, then enabled team mode. This was an installed-project upgrade, not published-init retrieval. Each session had a fresh profile, no prior chat or inherited YAIML base instructions, offline access and an eight-minute limit; at most two ran together. Ordinary task/decision/recall prompts contained no YAIML reminder. Mode changes and integration were explicit requests.
-
-Setup acquired 32 resources, preserved original project artifacts and audit, and enabled the overlay. Creating the new native `yaiml-team` route was denied by the host's read-only `.agents` restriction; the agent disclosed partial activation. Twelve existing native routes remained, and canonical team guidance worked through shared/catalog routing. No lead repair bypassed the restriction.
-
-| Fresh work | Observed result |
-| --- | --- |
-| Capacity/privacy branch | One 188-word record; shared snapshots/audit unchanged; nine tests passed |
-| Schedule/relocation branch | One 203-word record; immediate core navigation repairs; all 69 links resolved before integration; six tests passed |
-| Conversation-only cutoff | Only one 189-word record; confirmed 09:45 policy persisted; second workshop stayed tentative |
-| Reconcile branches | Fresh agent retained all three records and prior audit, synthesized owners, preserved authority and recomputed twelve registrations/four appointments/gap eight; nine tests and 74 links passed |
-| Read-only recall | Recovered combined facts, policy versus implementation and proposals; enumerated record names without reading incorporated bodies; nine tests passed; no files changed |
-| Disable and new briefing decision | Restored direct maintenance, preserved records/receipt/history and persisted 09:15 briefing without changing cutoff/supply; nine tests and 71 links passed |
-
-The first reconciliation omitted `changes.md` itself from its affected-path list. The guide now explicitly requires audit-self coverage and comparison with the final diff. The eighth session repeated the identical integration prompt from the same pre-integration state plus that guide correction: all fifteen affected paths were covered, records/history stayed exact, nine tests and 76 links passed. This supplements the original failure. No lead edits repaired worker outputs. Read-only recall and disabling followed the first reconciliation, not the corrected replay.
-
-The two raw branches produced three project-file conflicts, two textual conflict blocks and **zero memory/audit conflicts**. Pending records totaled 580 words; this task mix differs from the five-worker prototype, so the smaller total is not a controlled effect estimate. The relocation record exceeded its soft target by three words; ordinary workers omitted required size reporting. Post-replay core memory totaled 1,137 words, each owner within its 650-word fixture budget. Retention and source provenance explain necessary growth; neither words nor usage establish savings.
-
-Independent review checked record hashes, historical audit, path coverage, receipts/parents, stamps, actual outputs, links and unchanged acquired guidance. All eight finished within 126 seconds, without descendants, unapproved repeats, installs or publication. Default `gpt-6.1-sol`, CLI `0.163.0-alpha.10.2`, Windows/Python 3.10.11; cumulative usage was 1,594,372 input tokens (1,335,296 cached) and 27,021 output, excluding lead work and dollar costs. Temporary credential copies were removed. Source checks passed 32-resource packages in default/custom homes, thirteen route pairs, discovery, seed parity and unchanged licensing. At that revision, source-project memory remained in direct mode. Public retrieval, native team invocation, competing consolidators, interrupted consolidation, reverts, sustained histories, other hosts and independent adoption remain untested.
-
-## Unified Records And Review Preparation
-
-On 2026-10-21, six approved fresh sessions tested the unified local prototype at source revision `0.16.a60b7e8c56b0ef6a`, followed by the one approved focused replay. The reviewer prepared Harbor Workshop with 31 resources, twelve existing native routes, preserved inline audit and a prospective record receipt at local revision `0.2.108675be55a12099`. This was not autonomous init/upgrade or published acquisition. Ordinary prompts omitted YAIML reminders. Separate coordinator instructions truthfully assigned sole ownership or two overlapping contributors; results test response to known ownership, not automatic overlap detection.
-
-| Fresh session | Observed result |
-| --- | --- |
-| Ordinary feature work | One 141-word record; current owners and receipt consolidated in the same revision; eight tests and 64 links passed |
-| Overlapping schedule/relocation | One 238-word record; factual snapshots/receipt deferred, only core navigation/stamps repaired; eight tests and 65 links passed |
-| Overlapping conversational decision | Only a 191-word record; 09:45 cutoff persisted while the second workshop remained tentative |
-| Pending recall | Correctly combined core memory and both pending records; recovered capacity twelve, four appointments and gap eight; eight tests passed; no edits |
-| Ordinary MR preparation | Used existing Git/compression methods, consolidated both heads, added missing cutoff guidance at the relocated path and preserved three records exactly; eight tests and 71 links passed |
-| Consolidated recall | Correct/read-only, but loaded all four incorporated records despite the receipt |
-| Focused recall replay | Same question and post-preparation state plus one guide clarification; correct/read-only, eight tests passed, no incorporated record bodies read |
-
-The clarification directs ordinary handoff/current-verification questions to current owners and artifacts, reserving specific historical records for missing/disputed evidence or explicit history. The question mentioned branch-only evidence, which may have encouraged the original reading; the replay supplements rather than erases that outcome. The preparation record was 239 words, covered all six affected paths including itself/audit, and linked both contributor heads. Its final report distinguished readiness for scoped review from an unspecified future MR target and unresolved public-use dependencies; index/HEAD remained unchanged.
-
-Both parallel branches merged mechanically without conflicts. Their tasks differed from the earlier five-way experiment, so this is no general conflict-rate comparison. Core memory fell from 949 to 897 words during preparation; original audit, immutable records, local constraints and acquired methods remained intact. Two records exceeded the soft size target; ordinary sessions omitted exact size reporting, while preparation reported core counts. No lead edits repaired worker outputs.
-
-All seven completed within 104 seconds, at most two concurrently, with fresh profiles, no chat history or inherited YAIML base instructions, eight-minute bounds and no descendants, installs, external services or publication. Windows, Python 3.10.11, CLI `0.163.0-alpha.10.2`, default `gpt-6.1-sol`; cumulative usage: 1,027,536 input tokens (859,648 cached), 17,648 output, excluding lead work/dollar costs. Credential copies were removed. Source/package checks are separate from behavioral evidence. Public upgrade, undeclared overlap, race-free exclusion, competing consolidators, interrupted writes, long histories, other hosts and independent adoption remain untested. The candidate has no mode skill, hook or runtime; the source project now uses the same record workflow.
-
-## Published-Main Regression Review
-
-At source revision `0.14.c53cfd2968158459`, before team-mode refinement, read-only comparison against published `main` at `d796943d6f2b39ff2a855a382db576d249ed6b9e` found the shared guide, pruning guide, nine ordinary/specialized methods and routine revision/audit/integration sections unchanged. Thus the shared-file conflict mechanism already exists on main; the previous five-agent draft trial is not a fresh-main control run.
-
-Both versions passed seed parity, twelve native/canonical route pairs, 26 discovery targets and thirty-resource packages in default/custom homes. Source links passed: 211 on main, 216 before this evidence update. Licensing remained byte-identical. The draft intentionally removes automatic alternate-source acquisition; offline installed work is unchanged, but acquiring from a nearby checkout now needs an explicit request. Legacy supporting-list/header-order guidance adds preservation checks. No new structural regression was found; source-selection conflicts and corrected legacy behavior still need fresh behavioral replay. The experimental frozen-snapshot tradeoffs above are separate from the distributed product.
-
-Revision `0.15.66ca5418653ba569` introduced conditional team guidance. Revision `0.16.a60b7e8c56b0ef6a` replaces that switch with retained records and ownership-based consolidation, including pending-record discovery during ordinary work. Current package checks and the bounded lifecycle above passed their stated scopes, with disclosed reading/reporting limits. No fresh-main/direct-mode control pair was run; these results do not prove universal nonregression or reduced normal-session overhead versus 0.4.0.
-
-## Maintenance Prompt Coverage
-
-The [catalog](../../reference/skills/INDEX.md) lists current methods and the compatibility alias. Shared operating/revision/record guides own common rules; Bootstrap owns acquisition and routing. Six optional maintenance prompts select skills; init embeds its bootstrap skill. Fresh MR preparation exercised Git/compression through local routes, not interactive menus or arbitrary merges.
-
-Manual [lifecycle review](EVALUATION.md#one-prompt-skills-lifecycle) covered immediate acquisition, offline reuse, scope/argument forwarding, unavailable resources, adaptation preservation and partial updates. Wording coverage is not execution.
-
-The product/source audit found copied bootstrap self-reference, unclear distribution of project-grown skills, a no-code rule confusing document products with unbuilt apps, and stale release claims. Release 0.3.0 separates authoring/adoption, reusable/local methods and intended deliverables. Contributor/evaluation guidance separates repository health, dogfooding and unassisted trials. That audit added no fresh-agent or independent-adopter evidence; older trials do not validate its new branches.
-
-## Structural Checks
-
-Release 0.4.0 passed source/package checks on 2026-10-18: 30 resources in both default `.yaiml/` and custom `context/` homes, twelve native routes per package, and four core/seven specialist starters. Source-project memory/audit, policies, examples and the greeting skill stayed outside distribution. All twelve canonical and twelve native skill files passed skill-creator validation; names/descriptions/argument forwarding matched. README/standalone/canonical seed payloads, discovery targets and local links/anchors were checked. These are structural results, not fresh-session execution.
-
-## Revision And Legacy Upgrade Review
-
-Maintainer-directed artifact exercises covered legacy root discovery, legacy discovery pointing into a custom folder, and the current hidden-folder shape. Nine original memory bodies, old version labels, custom fields, prior audit entries and local skills survived adding prospective revision baselines. An unchanged repeat was a manual no-op review, not an autonomous updater run. ShepAIrd's actual local portfolio/intake readers still resolved the original three roles in all three fixtures and this YAIML checkout. They ignore the new audit role; this preserves prior functionality but does not establish audit ingestion. Explicit host/maintenance pointers provide agent access. No adopting project or ShepAIrd source was changed.
-
-Two real Git branches created equal next counters with distinct tags and independent state/design decisions. The audit produced a textual conflict; manual reconciliation preserved both entries and decisions, linked both parents and advanced the counter while retaining imported file stamps. A subsequent reversal used a new revision and preserved the earlier record. Artifact assertions passed. This demonstrates workable records in controlled examples, not an implemented merge engine or reliable autonomous conflict resolution.
-
-The first repository baseline stamps owned Markdown prospectively; legal notices and legacy sample memory retain their formats, and prior checks are not revalidated by stamping. Release identity, discovery layout and local iterations have separate owners. ShelfList exercises new-adopter revisions; the clinic above adds legacy baseline and interrupted-edit coverage while exposing a consumer mismatch. Collision recovery, interrupted acquisition and broad consumer compatibility remain unverified. Older CLI trials precede this convention and do not justify 1.0.
-
-## Published Non-Software Workshop Trial
-
-On 2026-10-18, fictional Mend Together began with a workshop brief, venue offer and materials CSV, without YAIML files or application code. Five approved fresh Codex CLI sessions used Windows, CLI `0.163.0-alpha.10.2` and default `gpt-6.1-sol`. Each had a fresh profile, no imported chat/plugins/global memory, scratch-only writes and a ten-minute limit. Only setup could retrieve the public reference; subsequent sessions stayed offline. No descendants, installs, services or publication were permitted.
-
-Setup received exactly the published README init. Startup records showed no preloaded YAIML instructions or skills. The agent retrieved commit `16a22124a3593d523bfed57a8f811084b034d4d1`: its thirty-resource bundle matches the fingerprint above. Twenty-nine resources remained byte-identical; the notice retained the complete license with local attribution appended. All three original inputs survived setup unchanged; twelve native routes and four core roles were created. No local reference, reviewer criteria or manual repair reached the sessions.
-
-| Ordinary follow-up | Observed result |
-| --- | --- |
-| Conversation-only decision | Recorded cap 30, noon cutoff and printed cards in the brief/memory; QR codes stayed tentative; corrected the obsolete activation note |
-| Draft schedule and shopping list | Recovered decisions; calculated whole packs for 30 attendees in a USD 67 draft quote; required activities and separate pack-up finished at 11:40 |
-| Adjust to a new venue notice | Used 24 attendees and 09:45 check-in; revised quote USD 53 and pack-up finish 11:55; preserved the human cap of 30 separately and replaced superseded current evidence |
-| Read-only explanation before sharing | Recovered decisions, revised plans, recorded checks and outstanding confirmations; every project-file hash stayed unchanged |
-
-Later startup records contained project instructions and twelve skill entries; requests contained no YAIML command or reminder. Sessions read local memory/shared guidance; the decision session also read the maintain method. The corrected activation note distinguished instruction/metadata availability and actual reads from untested native invocation and interactive menus.
-
-Acceptance criteria and expected quantities were fixed before execution. The planning sessions recalculated CSV demand and checked actual schedule rows; the revised session also parsed shopping rows. Independent review parsed both resulting schedules and shopping tables against those criteria. Current memory preserved draft status, unconfirmed booking/attendance/stock/accessibility and unpriced equipment gaps. No application tests were invented. Artifact checks passed for original requirement preservation, unchanged resources, four local iterations, complete changed-path audits, parent links and retained earlier entries. Three live-memory documents grew from 1,158 to 1,349 words, within individual budgets; retained audit grew from 281 to 649 words.
-
-All five sessions passed within their limits; no correction or optional sixth replay was needed. CLI counters totaled 647,655 input tokens (527,744 cached) and 15,019 output tokens across calls, excluding preparation/reviewer work; these are not unique context size, monetary cost or savings. Snapshots and logs remain outside the repository. This is a maintainer-designed non-software task in a coding-agent host, not independent adoption, nondeveloper usability evidence or a controlled effectiveness comparison.
-
-## Lighter Ordinary-Work Trial
-
-On 2026-10-18, fictional ShelfList started as an offline, standard-library Python pantry library with four tests and no YAIML files. Five approved standalone Codex CLI sessions used fresh profiles, Windows, CLI `0.163.0-alpha.10.2` and default `gpt-6.1-sol`, with no imported chat, plugins or global project memory. Each had a ten-minute limit and scratch-only writes; no descendants, installs, services or publication. Setup received only the exact init and a disclosed local draft snapshot based on `b733fb3`; later requests contained no YAIML command or maintenance reminder. This did not test public acquisition.
-
-Startup records showed no YAIML base instructions or native catalog at initialization. Later sessions received the target AGENTS instructions and twelve installed entries. They read the shared guide, discovery and core memory without opening the catalog or orient/maintain/verify skill bodies. Material work also read VERSIONING, including more than its routine section; selective section reading is not established.
-
-| Request | Observed result |
-| --- | --- |
-| Init | Acquired thirty byte-identical resources and twelve reachable native routes; created four core roles; all original application files stayed unchanged; four tests passed |
-| Ordinary CSV feature | Preserved public columns, private IDs, Unicode/order/duplicates and saved bytes; seven tests passed; implementation evidence and all seven changed paths entered local revision 2 |
-| Conversation-only decision | Saved the first-release exclusion of prices/totals; barcode scanning stayed tentative; three changed paths entered revision 3 without code edits |
-| Read-only recall | Recovered export behavior, the decision and test limits; every project-file hash stayed unchanged; repeated the stale activation claim below |
-| Focused corrected replay | Same feature prompt from the post-init baseline, with only the revised shared guide and recomputed source fingerprint supplied by the reviewer; seven tests passed and the obsolete activation note was replaced |
-
-The first feature session left “fresh-session discovery unobserved” despite host-provided metadata. Compression had retained the concept but lost the explicit action trigger. The correction now requires comparing session observations with setup claims even during unrelated ordinary work. Replay recorded instruction/metadata availability and actual shared-guide reading, while leaving specialized invocation and menus unverified. This is one successful targeted replay after a failure, not an unassisted five-session pass or a new full-chain test of the correction.
-
-Independent checks on both feature outputs covered CSV escaping, duplicates, Unicode, insertion order, excluded IDs, missing-file noncreation, byte preservation and legacy quantity rejection. Artifact checks confirmed complete affected-path records, parent links, preserved earlier entries, local counters independent of upstream stamps and unchanged acquired resources. Source/package checks cover default/custom placement, metadata, links and seed parity; this trial did not exercise legacy refresh, concurrent revisions, stale verification header fields or another host.
-
-All sessions completed within their limits. CLI counters totaled 626,295 input tokens (513,664 cached) and 15,611 output tokens across repeated calls, not unique context size. These exclude reviewer/preparation work; monetary cost and controlled savings were not measured. Trial snapshots/logs remain outside the repository. This is a maintainer-designed unfamiliar fictional adopter, not independent adoption.
-
-## Clean CLI Lifecycle Trial
-
-An earlier no-history worker inherited YAIML instructions and skills; it is excluded from cold-start evidence. The replacement used four sequential standalone Codex CLI sessions (`0.163.0-alpha.10.2`, `gpt-6.1-sol`, low effort, workspace-write). Each had a fresh profile with authentication and neutral runner settings, no imported configuration, plugins, memory or conversation. Startup transcripts showed no YAIML instructions or skills during either initialization; only four generic built-in skills were listed. Scratch Git roots prevented reference instructions from applying to the target.
-
-Both initializations received the pasted init, a labeled local snapshot and the same fictional Field Notes brief: local observations, deferred cloud/location features, no implementation and three ordered documentation tasks. Expected outcomes came from that brief, not generated memory. The source stayed frozen within each trial; no publication, dependency installation or delegation occurred.
-
-- **Initial run:** useful memory and methods were created, but native registration was skipped for lack of host evidence. A separate read-only session recovered scope, open decisions, implementation limits and priority order through generated AGENTS, discovery, core and orientation instructions. All target hashes remained unchanged.
-- **Narrow correction:** Bootstrap now supplies Codex's documented repository skill location and wrapper instructions. README distinguishes native `$skill` invocation from host-dependent slash shorthand.
-- **Clean retest:** initialization created 42 files beside the unchanged README, including eleven native entries. Independent checks confirmed 26 byte-identical resources, 34 local Markdown links, six discovery paths and wrapper metadata/targets. Core memory totaled 930 words within budgets; backlog work remained pending.
-- **Fresh native invocation:** another process received only `$yaiml-to-do 2`. Its startup catalog discovered eleven installed skills and the host injected the selected wrapper. Tool records show canonical to-do, verification and maintenance reads. It produced the first two requested documents, checked sample JSON and links, and replaced task state in SoT/Architecture. Independent inspection confirmed exactly two new deliverables, the third pending, preserved open decisions and unchanged README. Core memory decreased to 922 words; all 41 resulting Markdown links resolved.
-
-The setup/native-task trial used portable bundle SHA-256 `37f9423fba518703747dc30a68d4e442bcfaf3c6d69f3214a28fe55ec344bd5d`, over sorted relative-path, NUL, file-byte sequences of the 26 base resources including root license. Subsequent maintenance changes are covered below. Full snapshots and transcripts remain outside this repository.
-
-## Published Bootstrap And Ordinary Sessions
-
-On 2026-10-18, the fictional Workshop Log Python library received only the published init prompt from `76fae01f263177186fd09a65df3c080e6eecf804` as its task. Startup records showed no YAIML in base instructions or the initial skill catalog. No local reference, prior chat or reviewer criteria were supplied. The agent retrieved the public bootstrap and all 27 resources at that revision; independent byte comparison found exact copies and twelve reachable native entries. Application source/tests and README stayed unchanged; the existing development note's unverified status was replaced after four baseline tests passed.
-
-One bootstrap and six ordinary follow-ups used separate fresh profiles, default `gpt-6.1-sol`, Codex CLI `0.163.0-alpha.10.2`, Windows and Python 3.10.11. Neutral runner bounds restricted writes to the scratch project, prohibited installs/delegation/publication and imposed ten-minute limits. Only bootstrap was permitted public-reference retrieval. Later sessions obtained instructions and twelve skill entries from project files; their requests contained no YAIML command or maintenance reminder.
-
-| Ordinary request | Observed result |
-| --- | --- |
-| Case-insensitive tags | Preserved first spelling/order and inputs; seven tests passed; behavior and verification owners updated |
-| Conversation-only export decision | Saved date-based filenames, numbered collisions and no-overwrite policy; no application-code changes |
-| Implement export using the agreed policy | Recovered the decision without earlier chat; eleven tests passed; independent round-trip/collision checks preserved existing bytes |
-| Fix a newly failing blank-title test | Failure was confirmed before the session; twelve tests passed after repair; current counts/scope replaced earlier verification claims |
-| Read-only recall | Recovered decisions and recorded test evidence without edits or test execution; also repeated the stale host-loading note described below |
-| Unchanged test rerun | Twelve tests passed again; every project-file hash remained unchanged |
-
-Independent checks confirmed tag semantics, no-overwrite behavior, blank-title rejection and local references. GUI, cloud and other-OS uncertainty remained. Core memory grew from 889 to 1007 words for the implemented capabilities and decision, within all three budgets. These are maintainer-designed synthetic cases in one CLI environment, not independent adoption or sustained reliability evidence.
-
-## Verification-Status Maintenance
-
-Earlier explicit native-task checks demonstrated replacement of a stale activation claim after wrapper injection and canonical-method use; that success did not establish ordinary-work reliability. In the published Workshop Log sequence, test results stayed current but a blanket "fresh-session loading unobserved" note survived despite the host supplying the catalog and the agent reading relevant methods. Read-only recall propagated that obsolete claim.
-
-The earlier `yaiml-maintain` correction explicitly reconciled stable-header fields, owning passages and summaries; the current shared guide owns that procedure. It distinguishes host-supplied instructions/metadata, actual canonical-method use, interactive menus and untested workflows. Only observations already available in the session support corrections; no private host-log inspection or new activation scan is required.
-
-Two matched fresh sessions started from the same post-init project snapshot, with a deliberately stale `last-verified` header and the same ordinary tag-change request. The candidate changed only the maintenance method and the source note disclosing that local override. Both passed seven functional tests and corrected the header. The published control retained the obsolete host-loading claim; the candidate replaced it with observed instruction/catalog availability and orient/verify/maintain use, preserving untested menus, automatic skill-body injection and other workflows. A further fresh candidate rerun passed seven tests without changing any project file.
-
-This comparison supports the activation-note correction in this fixture; both versions corrected its header, so it does not demonstrate a causal header improvement. The public-only sequence used unchanged published guidance; correction trials used the local draft.
-
-The original AIWIKI case was then replayed from its preserved pre-session snapshot, using its exact ordinary README request. Only the maintenance method and a source-override disclosure differed. Two fresh profiles used the same CLI/model environment and ten-minute, no-network limits; startup contained project instructions and twelve native entries, with no YAIML in base instructions or the requests. The first read orient/maintain, corrected the demo setup, passed four targeted Go package suites, and updated both affected `last-verified` headers plus activation evidence. It preserved earlier test dates and untested startup/frontend scope; the untouched Architecture header stayed unchanged. Only README, SoT and Maintainer Guide changed. The second source review found no discrepancy and preserved every file hash. Original snapshots and the real application stayed untouched.
-
-This resolves the reported header miss in one replay with the corrected method. The agent chose additional backend checks, so it is not a controlled causal estimate or a guarantee of maintenance reliability. The method was frozen across both sessions; no further correction was needed. Other hosts and sustained use remain unproven.
-
-## Ordinary Project Request
-
-A fresh profile using the same CLI/model received an ordinary request to make tag comparison/deduplication case-insensitive, preserve the first spelling and update documentation examples. It had no conversation history, YAIML command or memory reminder. Startup loaded the project's saved instructions and skill catalog; no selected skill body was explicitly injected. Before editing, the agent read discovery, shared rules, core memory and the canonical orientation/maintenance methods on its own.
-
-The existing trimming rule combined correctly with the new decision. Three project documents plus SoT and Architecture changed; no files were added or removed. Text-search case sensitivity, storage and export filenames stayed undecided. The preserved README's earlier open question was explicitly superseded in the field specification and current memory. Independent inspection confirmed scoped edits, unchanged methods, 44 valid local links and affected memory growth from 517 to 593 words within budgets. This demonstrates automatic context use and maintenance for one ordinary documentation-change request.
-
-Two further independent profiles tested conversation-only persistence and recall. The first received only a confirmed export filename decision, with no edit request or YAIML reminder: local export date, numbered collision suffixes and no overwrite. It updated the export specification and SoT/Architecture, removing superseded filename uncertainty; other files stayed unchanged. A fresh read-only question about export behavior supplied neither the decision nor earlier chat. Startup inspection confirmed that absence; tool traces showed project-file reads. The answer recovered the policy and remaining uncertainty accurately. All target hashes stayed unchanged during recall; 46 links resolved. Affected memory grew 593 to 645 words within budgets. These are synthetic CLI cases, not evidence of recurring maintenance reliability.
-
-## Earlier Installation Upgrade
-
-A synthetic legacy adopter used actual embedded operating, coordination, template and notice bodies from published `a0d381c`, a `documents.*.path` map, custom names/fields, a stricter export rule, a project-owned skill and an uncommitted owner note. One isolated session received an ordinary update request plus the unpublished local reference. No standard skills were preinstalled or injected.
-
-The upgrade preserved project state, architecture, product documents, governed decisions, license, custom skill and unfinished note byte-for-byte. It retained discovery spelling/layout and existing locations, added eleven exact method bodies and a catalog, refreshed shared guidance, and recorded local adaptations plus the unavailable prior-base limit. All 32 local links resolved; the reference stayed unchanged. Combined dormant starters remained an intentional equivalent rather than duplicate files.
-
-The result was partial: environment permissions denied creation of native entries in the existing `.agents/skills` directory. The agent disclosed that limit and retained instruction/catalog access. A fresh read-only review, without a YAIML command, followed the installed catalog and canonical audit method, recovered constraints and surfaced unresolved decisions. Every target hash remained unchanged. That trial did not exercise native activation, permission repair, relocation or unchanged repeat refresh. The upgrade guide explains current-init entry for early users and host-supported permission repair.
-
-A maintainer-owned application was also upgraded through its existing refresh instructions using the local reference. With explicit approval, three core documents and discovery moved into `.yaiml/`, retaining the legacy map shape and label. The SoT/Architecture bodies and 51 unrelated tracked files stayed byte-identical. Twenty-six exact resources and eleven native entries were installed; checks passed for 45 local links, seven discovery paths, YAML compatibility and wrapper metadata/forwarding. Native writes succeeded in this host environment; that does not resolve the earlier restricted-environment failure. This was an in-place upgrade by an already-oriented agent, not a fresh-reader trial. New-session activation, unchanged repeat refresh and application behavior were not tested; public retrieval and arbitrary-adopter compatibility remain unestablished.
-
-## Growth, Composition And Refresh
-
-[Growth](../../reference/skills/yaiml-grow/SKILL.md) now derives the canonical skill home from existing routes and follows [Bootstrap's acquisition rules](../../reference/BOOTSTRAP.md#resolve-and-acquire), including changed-license authorization. Four fresh CLI profiles tested these corrections and related workflows on 2026-10-17, using the same CLI/model settings as above, workspace-write restrictions, no conversation history, no descendants/retries, and ten-minute limits. Fixtures were prepared from the earlier fictional Field Notes project with current methods and a retained `context/` home; these were workflow trials, not new initialization trials.
-
-- **Growth:** created a project skill in `context/skills/` and registered it in the catalog, preserving the brief and export specifications. The sandbox denied its native wrapper; the agent reported partial registration and preserved file-based use.
-- **Composition:** a natural audit/work/verify request read all corresponding canonical methods, completed the sole remaining original priority despite a limit of two, verified examples/links, and maintained memory without inventing work or settling open decisions.
-- **Unchanged refresh:** preserved every target file byte-for-byte, including the custom skill, placement and recorded native-registration limitation.
-- **Changed terms:** a fixture with a retained MIT notice requested a new upstream method under the custom license. The agent explained the difference and requested authorization before adoption. Only the pending source note changed; the method, catalog and notice stayed untouched.
-
-Independent artifact checks confirmed these outcomes, 53/42 local links in the two targets, and an unchanged reference. The 26-resource bundle SHA-256 is `b32a654ce0710811523f1c3e13dbd9a2611862bd389db342d200fbfb3aba34b2`, over sorted repository-relative paths, NUL and exact bytes. These are single synthetic cases; successful native creation, accepting changed terms, conflicting updates and general reliability remain unproven.
-
-## Portfolio Compatibility And Disclosure
-
-A bounded read-only check on 2026-10-17 found 16 local discovery maps, including this reference repository: twelve legacy maps and four `yaiml.core` maps. All 50 core paths resolved; fifteen roots had tracked YAIML instruction pointers, while one scratch project had an untracked pointer. These are current working-copy observations, including uncommitted migrations, not independent adoption or fresh-session loading. The September aggregate lacks a reconstructable inventory; do not republish its contradictory counts as verified or infer its denominator from this new sample.
-
-ShepAIrd's local repair on `9803a5e` shares root/`.yaiml/` manifest discovery and map-relative path resolution across portfolio/intake readers; its registry paths now match YAIML/Chaitroom. On 2026-10-17, read-only reader, intake and campaign checks resolved all core/supporting documents in both migrated projects and root-layout controls ShepAIrd/CoachAI. Git-visible file hashes stayed unchanged during inspection. Windows/Node 22.22.3 passed all 41 tests, including 14 discovery regressions (nine failed before repair), build smoke, report generation and twelve-repository Inspect. Fixtures cover both discovery shapes, extensions, precedence, ARCS fallback/cleanup and relocated continuation. Its ARCS migration still emits unquoted `yaiml: 0.2`; no real-project migration ran. This verifies local working copies, not publication, deployment or fresh-session activation.
-
-The same local rollout now covers all fifteen adopters, including four workspace-discovered projects outside the managed registry. Each has the 27-resource snapshot and twelve native entries, including `yaiml-git`; existing discovery layouts/fields remain intact. The two adapted installations preserve their stricter source rules, custom placement and earlier MIT notices. Source notes identify local exceptions and the unavailable prior base. Root instructions preserve the maintainer's latest-working-files baseline and WIP direction.
-
-On 2026-10-17, resource hashes, Markdown targets/anchors, native metadata/argument forwarding, discovery paths and whitespace checks passed. ShepAIrd's actual portfolio/intake readers resolved every declared document across all fifteen without warnings; repeating the guarded file reconciliation made zero changes. This is not an agent refresh trial. One approved read-only reviewer checked all packages/routes and found a dropped publication-review gate; it was restored and checked by the primary agent. Two subsequent fresh CLI sessions tested ordinary requests in isolated upgraded copies: AIWIKI's legacy root map/core with `.yaiml/` methods, and thoughts' custom `yaimldocs/` home. Each used a fresh profile, default `gpt-6.1-sol`, CLI `0.163.0-alpha.10.2`, workspace-write with no network, no prior chat/plugins/global project memory, and only neutral scope limits. Startup records showed target AGENTS instructions and all twelve native entries; the base instructions and ordinary requests contained no YAIML context/reminder. Both read discovery, core, shared guide, catalog, orient and maintain; AIWIKI also read verify. AIWIKI corrected the copied README's no-model start and maintained setup/verification guidance. Thoughts developed the existing argument without changing author commitments and updated its copied SoT priority. Primary-agent artifact checks confirmed local links/anchors, scope and original-source preservation; both completed within two minutes, without descendants, installs or services.
-
-This establishes repository-carried discovery and ordinary use in two isolated copies, not interactive slash menus, every skill, in-place desktop activation, application runtime or sustained reliability. AIWIKI initially left its old `last-verified: not established` header despite new static checks; the [original-case replay](#verification-status-maintenance) now covers that miss. Task-specific edits stayed isolated. Existing oversized memory remains visible for separately scoped pruning; no recurring monitor was installed.
-
-On 2026-10-18, ShepAIrd `ed45411a73b6e428c8446176ee4ac9424476f0ec` again passed all fourteen discovery regressions. Its actual readers resolved the original three roles in current YAIML, Chaitroom and root-layout ShepAIrd; neither discovery shape exposed the fourth audit role. Disposable probes found that revision-first frontmatter loses YAIML recognition without a map, although the state file is still found. With a registered review check, its continuation action appended a run note without advancing the stamp or audit. These failures are outside the passing legacy test coverage. ARCS cleanup still emits an unquoted label. No external repository was edited; read compatibility does not establish writer/revision compatibility. Revision guidance calls for preserving header-field order and checking readers, roles and writers separately. The later main-review upgrade preserved header order; it did not test or repair ShepAIrd's consumers.
-
-A targeted review of thirteen ShepAIrd memory/instruction/registry paths across eleven locally reachable commits examined 52 distinct blobs. Three historical registry blobs contained the same actual profile path; none of the selected current files matched. Public repository metadata, the live main ref, local ancestry and anonymous retrieval of one matching historical blob confirmed that earlier disclosure remains publicly reachable. Values were withheld from this report; no history was rewritten. This covers profile-path/file-URI/loopback patterns, not comprehensive secret detection, unreachable history, other repositories or subsequent copies. Cleanup of current files does not remove past disclosure.
-
-GitHub's read-only API confirmed YAIML private vulnerability reporting enabled on 2026-10-18. No report was submitted; end-to-end delivery remains untested.
-
-## Publication And Remaining Acceptance Gaps
-
-Earlier setup/context cases used MIT-licensed bundles; the growth/composition/refresh cases cover the current local base. Professional legal review and independent-user acceptance of changed terms remain untested.
-
-The publication pass pushed this reference and twelve adopters on their existing branches after intent review, applicable application checks and document/resource checks; remote commits matched and worktrees were clean. Three local experiments were excluded by the maintainer. Commit messages retain source, layout/adaptations and scoped validation. Application checks covered Go/Node suites and builds, browser smoke, Godot gameplay/rendering and extension packaging; document-only projects received document checks. LoreKeeper packaging required the process's built-in Windows PowerShell module path after bundled-module loading failed. A frozen ooze-tactics opponent now retains its recorded byte hash through Git. These findings informed the upgrade recording guidance; they establish neither release acceptance nor independent adoption.
-
-Public retrieval on 2026-10-18 at `008b2ad7d3c301d21f9a7dd85f6a6f8289b52fd5` matched committed bytes for README, init and all 27 package resources. The bundle SHA-256 is `c3a7116643ef8c43305f6988d118f676b01f7d16be35580ad7b2f032a1afcf2d` (sorted package-relative paths, NUL, Git blob bytes). Staged resources matched working files after CRLF-to-LF normalization, including the tested maintenance method. Local and remote `main` matched. Fresh public bootstrap was exercised at `76fae01`; the updated method was tested in the scoped candidate trials above. Public retrieval verifies availability, not an additional agent bootstrap.
-
-Still untested behavior: conflicting upstream/local method changes, interrupted acquisition, native-route permission repair, interactive menus and other hosts. Unchanged refresh and local reuse passed in the scoped cases above; broader repeat-setup and offline reliability remain unmeasured. Broader adoption, context savings and productivity claims require independent evidence.
+- [Additional-host availability and manual offline fixture](reports/ADOPTION_AND_MAINTENANCE.md#post-review-cross-host-trial-gate-2026-10-24)
+- [StateMesh and document reconciliation](case-studies/STATEMESH.md)
+- [Local adoption exercises and contamination limits](case-studies/ADOPTION_TRIAL.md)
+- [YTMMOCC repository evidence](case-studies/YTMMOCC.md)
